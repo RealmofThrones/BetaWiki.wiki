@@ -1,1 +1,0 @@
-Tips on starting out
