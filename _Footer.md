@@ -1,1 +1,1 @@
-test
+Find our Discord here:
