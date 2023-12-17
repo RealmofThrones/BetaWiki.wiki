@@ -1,11 +1,11 @@
-**Need help installing the mod? On this page you will find anything you need to know!**
+## **Need help installing the mod? On this page you will find anything you need to know!**
 
-**If a video works better for you check out Carolina Warlords official installation Video!**
+## **If a video works better for you check out Carolina Warlords official installation Video!**
 
 https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 
-**Before you start installing the mod make sure you have the following things!**
+## **Before you start installing the mod make sure you have the following things!**
 
 1. Get the newest version of [RoT](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907?tab=files)!
 
@@ -22,7 +22,9 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 7. Make sure you have a software to open archive files. We strongly recommend [7zip](https://7-zip.org)!
 
 
-**Now to the actual installation part!**
+
+
+## **Now to the actual installation part!**
 
 **Step 1:** Right click the file called "ROT 5.0 for Bannerlord 1.2.6 Beta.7z". Now select **extract**: (Don't worry, it works on 1.2.7!)
 
