@@ -24,7 +24,7 @@
 
 **Blackfyre** stealable from _Aegon Targaryen_
 
-**Red Viper's Spear** stealable from _Overyn Martell_
+**Red Viper's Spear** stealable from _Oberyn Martell_
 
 **Celtigar Valyrian Steel Axe** stealable from _Arthor Celtigar_
 
