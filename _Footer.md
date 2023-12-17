@@ -1,1 +1,1 @@
-Find our Discord here:
+Find our Discord here: https://discord.gg/q4MPDPNk8k
