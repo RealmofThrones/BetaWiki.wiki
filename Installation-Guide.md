@@ -57,4 +57,4 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 
 
-**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also check our common issues page here!**
+**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
