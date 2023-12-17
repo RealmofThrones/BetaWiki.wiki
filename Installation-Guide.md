@@ -28,29 +28,29 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 **Step 1:** Right click the file called "ROT 5.0 for Bannerlord 1.2.6 Beta.7z". Now select **extract**: (Don't worry, it works on 1.2.7!)
 
-![](https://imgur.com/M6y5Ovr)
+![](https://i.imgur.com/o3REwQy.png)
 
 **Step 2:** Open the **FOLDER** called ROT 5.0 **for Bannerlord 1.2.6 Beta** you got out of the extract from Step 1. You should now see a folder called **Modules**!
 
-![](https://imgur.com/9S2wLJw)
+![](https://i.imgur.com/9S2wLJw.png)
 
 **Step 3:** Right click that modules folder and hit copy!
 
 **Step 4:** Navigate to your Bannerlord installation path! Usually it's _Steam\steamapps\common\Mount & Blade II Bannerlord_. You should now see something like this:
 
-![](https://imgur.com/IAaMc10)
+![](https://i.imgur.com/IAaMc10.png)
 
 **Step 5:** Right click somewhere in the free space and hit paste! Now a small window should appear that shows you the copy progress:
 
-![](https://imgur.com/NpjLmhg)
+![](https://i.imgur.com/NpjLmhg.png)
 
 **Step 6:** Once that has finished you can go into the Modules folder of your Bannerlord directory and check in the 4 RoT folders are there:
 
-![](https://imgur.com/t67gCbt)
+![](https://i.imgur.com/t67gCbt.png)
 
 **Step 7:** Install Harmony, ButterLib, Mod Configuration Menu and UIExtender the exact same way!
 
 **Step 8:** Launch the game and activate the mods in the Launcher! The RoT modules are automatically in the correct order!
 
-![](https://imgur.com/4sY93D3)
-![](https://imgur.com/rzuVoOF)
+![](https://i.imgur.com/4sY93D3.png)
+![](https://i.imgur.com/rzuVoOF.png)
