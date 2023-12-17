@@ -1,5 +1,7 @@
 ###  **Some of the more Unique weapons are stealable from notable characters. The stealable weapons include:**
 
+
+
 **Renly's Sword** stealable from _Renly Baratheon_
 
 **Roose Bolton's Sword** stealable from _Roose Bolton_
