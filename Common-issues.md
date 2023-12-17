@@ -15,4 +15,4 @@ You either didn't use 7zip as software to unpack your mod or you didn't have eno
 
 **NPCs are giants?**
 
-You probably use HotButter or another mod that changes models. Make sure you load it above RoT
+You probably use HotButter or another mod that changes models. Make sure you load it above RoT!
