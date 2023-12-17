@@ -4,7 +4,6 @@
 
 https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
-
 ## **Before you start installing the mod make sure you have the following things!**
 
 1. Get the newest version of [RoT](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907?tab=files)!
