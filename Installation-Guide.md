@@ -49,7 +49,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ### **Step 7:** Install Harmony, ButterLib, Mod Configuration Menu and UIExtender the exact same way!
 
-### **Step 8:** Launch the game and activate the mods in the Launcher! The RoT modules are automatically in the correct order!
+### **Step 8:** Launch the game and activate the mods in the Launcher! The RoT modules are automatically in the correct order! ALways load RoT at the bottom of your loadorder!
 
 ![](https://i.imgur.com/4sY93D3.png)
 ![](https://i.imgur.com/rzuVoOF.png)
