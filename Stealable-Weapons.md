@@ -1,0 +1,48 @@
+###  **Some of the more Unique weapons are stealable from notable characters. The stealable weapons include:**
+
+**Renly's Sword** stealable from _Renly Baratheon_
+
+**Roose Bolton's Sword** stealable from _Roose Bolton_
+
+**Brightroar** stealable from _Tywin Lannister_
+
+**Barristan Selmy's Sword** stealable from _Barristan Selmy_
+
+**Red Rain** stealable from _Hilmar Drumm_
+
+**Lady Forlorn** stealable from _Lyn Corbray_
+
+**Vigilance** stealable from _Baelor Hightower_
+
+**Heartsbane** stealable from _Randyll Tarly_
+
+**Weirwood Bow** stealable from _Ygritte_
+
+**Blackfyre** stealable from _Aegon Targaryen_
+
+**Red Viper's Spear** stealable from _Overyn Martell_
+
+**Celtigar Valyrian Steel Axe** stealable from _Arthor Celtigar_
+
+**Darksister** stealable from _Daenerys Targaryen_
+
+**Lightbringer** stealable from _Stannis Baratheon_
+
+**Dawn** stealable from _Edric Dayne_
+
+**Widows Wail** stealable from _Joffrey Baratheon_
+
+**Nightfall** stealable from _Rodrik Harlaw_
+
+**Sword of the Mountain** stealable from _Gregor Clegain_
+
+**Oathkeeper** stealable from _Brienne of Tarth_
+
+**Robert Baratheon's Hammer** stealable from _Robert Baratheon_
+
+**Ice** stealable from _Robb Stark_
+
+**Spear of the Unsullied** stealable from
+
+**Longclaw** stealable from _Jon Snow_
+
