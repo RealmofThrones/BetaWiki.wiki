@@ -54,3 +54,8 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ![](https://i.imgur.com/4sY93D3.png)
 ![](https://i.imgur.com/rzuVoOF.png)
+
+
+
+
+**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also check our common issues page here!**
