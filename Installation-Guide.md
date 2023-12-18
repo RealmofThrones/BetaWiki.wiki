@@ -60,9 +60,15 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ### Step 1: Right click your game in steam.
 ### Step 2: Select properties.
+
+![](https://i.imgur.com/4fiFN5N.png)
+
 ### Step 3: Go to _Betas_.
+
+![](https://i.imgur.com/2Fz3HnK.png)
+
 ### Step 4: Select the required version from the drop down menu!
 
-
+![](https://i.imgur.com/X5uhjVk.png)
 
 **Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
