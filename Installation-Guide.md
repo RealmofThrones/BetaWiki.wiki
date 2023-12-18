@@ -25,7 +25,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ## **Now to the actual installation part!**
 
-### **Step 1:** Right click the file called "ROT 5.0 for Bannerlord 1.2.6 Beta.7z". Now select **extract**: (Don't worry, it works on 1.2.7!)
+### **Step 1:** Right click the file called "ROT 5.0 for Bannerlord 1.2.6 Beta.7z". Now select **extract** (Don't worry, it works on 1.2.7!):
 
 ![](https://i.imgur.com/o3REwQy.png)
 
