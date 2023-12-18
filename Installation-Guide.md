@@ -56,5 +56,13 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 
 
+## Changing Game Versions on Steam
+
+### Step 1: Right click your game in steam.
+### Step 2: Select properties.
+### Step 3: Go to _Betas_.
+### Step 4: Select the required version from the drop down menu!
+
+
 
 **Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
