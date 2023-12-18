@@ -14,7 +14,7 @@
 
 **Red Rain** stealable from _Hilmar Drumm_
 
-**Lady Forlorn** stealable from _Lyn Corbray_
+**Lady Forlorn** stealable from _Lynn Corbray_
 
 **Vigilance** stealable from _Baelor Hightower_
 
@@ -36,7 +36,7 @@
 
 **Widows Wail** stealable from _Joffrey Baratheon_
 
-**Nightfall** stealable from _Rodrik Harlaw_
+**Nightfall** stealable from _Harras Harlaw_
 
 **Sword of the Mountain** stealable from _Gregor Clegain_
 
