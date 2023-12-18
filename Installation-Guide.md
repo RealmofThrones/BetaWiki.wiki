@@ -58,10 +58,10 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ## Changing Game Versions on Steam
 
-### Step 1: Right click your game in steam.
-### Step 2: Select properties.
-### Step 3: Go to _Betas_.
-### Step 4: Select the required version from the drop down menu!
+### Step 1:### Right click your game in steam.
+### Step 2:### Select properties.
+### Step 3:### Go to _Betas_.
+### Step 4:### Select the required version from the drop down menu!
 
 
 
