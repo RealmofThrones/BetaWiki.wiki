@@ -24,4 +24,4 @@ There are other dragons available via the cheat menu. Those dragons have the pre
 1. Open the in game console (alt + tilde, that`s the button under ESC).
 2. Type in `config.cheat_mode 1` and hit enter.
 3. Open your inventory. On the left side you can see all items available. Take the dragon you want.
-4. Repeat step 1 and type in `config.cheat_mode 0` and hit enter!
+4. Repeat step 1, type in `config.cheat_mode 0` and hit enter!
