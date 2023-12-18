@@ -16,7 +16,7 @@ With 5.0 RoT added another way to get 1 dragon. The player is now able to visit 
 
 **BEWARE** You only have **one** chance to beat him, should you loose he will **leave that save forever**, so be prepared or make sure to save! That fight is extremely hard since you will have to fight him in civilian gear while he has a full armor and a 2H sword!
 
-**PRO TIP: Use the photo mode bannerlord provides to scout his position. WHile using the Photo mode time is frozen and makes it way easier to find him**
+**PRO TIP: Use the photo mode bannerlord provides to scout his position. While using the Photo mode time is frozen and makes it way easier to find him!**
 
 
 ## Cheat Menu
