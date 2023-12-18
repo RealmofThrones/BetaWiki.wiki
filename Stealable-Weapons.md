@@ -46,7 +46,7 @@
 
 **Ice** stealable from _Robb Stark_
 
-**Spear of the Unsullied** stealable from
+**Spear of the Unsullied** stealable from _Greyworm_
 
 **Longclaw** stealable from _Jon Snow_
 
