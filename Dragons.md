@@ -18,6 +18,11 @@ With 5.0 RoT added another way to get 1 dragon. The player is now able to visit 
 
 **PRO TIP: Use the photo mode bannerlord provides to scout his position. While using the Photo mode time is frozen and makes it way easier to find him!**
 
+![](https://i.imgur.com/WkallsY.png)
+_**Gimli**_
+
+![](https://i.imgur.com/5EqsElT.png)
+_**Maegor**_
 
 ## Cheat Menu
 
