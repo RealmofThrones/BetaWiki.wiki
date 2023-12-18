@@ -8,4 +8,4 @@ Milk of the poppy is a healing item in Realm of Thrones. A player can buy it fro
 
 **Pro Tip:** Use the photo mode Bannerlord provides, to scout out his position. While using the photo mode time is frozen!
 
-**Pro Tip 2:** If you don't want to look for him, you can use the command rot.unlock_town_traders while in cheat mode to unlock his option in the city menu instantly!
+**Pro Tip 2:** If you don't want to look for him, you can use the command `rot.unlock_town_traders` while in cheat mode to unlock his option in the city menu instantly!
