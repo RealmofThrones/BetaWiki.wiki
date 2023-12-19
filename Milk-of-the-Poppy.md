@@ -1,4 +1,4 @@
-Milk of the poppy is a healing item in Realm of Thrones. A player can buy it from Maester Pycelle in King's Landing. He walks around town just like Good Master Thorzak does in Mereen. Once the player talked to him for the first time, every time after that the player can directly talk to him via the city menu. The player can then use it to heal himself in battle for up to 50 HP. An indication of how many potions the player has left can be seen in the top left corner!
+Milk of the poppy is a healing item in Realm of Thrones. A player can buy it from Maester Pycelle in King's Landing. He walks around town just like Good Master Thorzak does in Mereen. Once the player talks to him for the first time, every time after that the player can directly talk to him via the city menu. The player can then use it to heal himself in battle for up to 50 HP. An indication of how many potions the player has left can be seen in the top left corner!
 
 ![](https://i.imgur.com/njwUBlv.png)
 
