@@ -7,10 +7,6 @@ With BCP you get overall better Banners! You'll also be able to get custom Banne
 
 For custom banner codes visit our [Discord](https://discord.gg/q4MPDPNk8k)!
 
-### **[Kingdom Destruction](https://www.nexusmods.com/mountandblade2bannerlord/mods/4109)**
-
-Kingdom Destruction lets entire Kingdoms vanish from the game, once specific requirements are met. Created by Windwhistle
-
 ### **[ Moloch's Duels](https://www.nexusmods.com/mountandblade2bannerlord/mods/1417)**
 
 This mod allows you to challenge another lord to a one-on-one duel! Created by MolochS22
