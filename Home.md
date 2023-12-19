@@ -13,7 +13,7 @@ We recommend using this extension to make your life easier and GitHub Wikis sear
 
 [GitHub Wiki Search for Safari](https://apps.apple.com/us/app/github-wiki-search/id1594190145)
 
-If you are looking for something specific us this searchbar on the right side:
+If you are looking for something specific us this searchbar on the right side (only available with the extension above):
 
 ![](https://i.imgur.com/LyFsMhm.png)
 
