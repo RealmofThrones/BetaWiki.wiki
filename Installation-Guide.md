@@ -1,6 +1,6 @@
-# **Need help installing the mod? On this page you will find anything you need to know!**
+# **Need help installing the mod? On this page, you will find anything you need to know!**
 
-## **If a video works better for you check out Carolina Warlords official installation Video!**
+## **If a video works better for you check out Carolina Warlords' official installation Video!**
 
 https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
@@ -18,14 +18,14 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 6. Make sure your game is on the correct game version! If you don't know how to change game versions scroll further down! (Currently 1.2.7)
 
-7. Make sure you have a software to open archive files. We strongly recommend [7zip](https://7-zip.org)!
+7. Make sure you have software to open archive files. We strongly recommend [7zip](https://7-zip.org)!
 
 
 
 
 ## **Now to the actual installation part!**
 
-### **Step 1:** Right click the file called "ROT 5.0 for Bannerlord 1.2.6 Beta.7z". Now select **extract** (Don't worry, it works on 1.2.7!):
+### **Step 1:** Right-click the file called "ROT 5.0 for Bannerlord 1.2.6 Beta.7z". Now select **extract** (Don't worry, it works on 1.2.7!):
 
 ![](https://i.imgur.com/o3REwQy.png)
 
@@ -33,13 +33,13 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ![](https://i.imgur.com/9S2wLJw.png)
 
-### **Step 3:** Right click that modules folder and hit copy!
+### **Step 3:** Right-click that module's folder and hit copy!
 
-### **Step 4:** Navigate to your Bannerlord installation path! Usually it's _Steam\steamapps\common\Mount & Blade II Bannerlord_. You should now see something like this:
+### **Step 4:** Navigate to your Bannerlord installation path! Usually, it's _Steam\steamapps\common\Mount & Blade II Bannerlord_. You should now see something like this:
 
 ![](https://i.imgur.com/IAaMc10.png)
 
-### **Step 5:** Right click somewhere in the free space and hit paste! Now a small window should appear that shows you the copy progress:
+### **Step 5:** Right-click somewhere in the free space and hit paste! Now a small window should appear that shows you the copy progress:
 
 ![](https://i.imgur.com/NpjLmhg.png)
 
@@ -47,7 +47,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ![](https://i.imgur.com/t67gCbt.png)
 
-### **Step 7:** Install Harmony, ButterLib, Mod Configuration Menu and UIExtender the exact same way!
+### **Step 7:** Install Harmony, ButterLib, Mod Configuration Menu, and UIExtender the same way!
 
 ### **Step 8:** Launch the game and activate the mods in the Launcher! The RoT modules are automatically in the correct order! Always load RoT at the bottom of your loadorder!
 
@@ -58,7 +58,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ## Changing Game Versions on Steam
 
-### Step 1: Right click your game in steam.
+### Step 1: Right-click your game on Steam.
 ### Step 2: Select properties.
 
 ![](https://i.imgur.com/4fiFN5N.png)
@@ -67,8 +67,8 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ![](https://i.imgur.com/2Fz3HnK.png)
 
-### Step 4: Select the required version from the drop down menu!
+### Step 4: Select the required version from the drop-down menu!
 
 ![](https://i.imgur.com/X5uhjVk.png)
 
-**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
+**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also, check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
