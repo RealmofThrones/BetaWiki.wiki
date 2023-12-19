@@ -7,3 +7,8 @@ In this wiki you will find information on some of the in game items and features
 
 If you are looking for something specific us this searchbar on the right side:
 
+![](https://i.imgur.com/LyFsMhm.png)
+
+You can also use this sidebar on the right to access a page directly:
+
+![](https://i.imgur.com/MLJw8iS.png)
