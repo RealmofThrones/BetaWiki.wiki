@@ -5,6 +5,14 @@
 
 In this wiki you will find information on some of the in game items and features of Realm of Thrones. This wiki will be a continous Work-in-Progress. We will add to it as we see fit.
 
+We recommend using this extension to make your life easier and GitHub Wikis searchable:
+
+[GitHub Wiki Search for Chrome](https://chromewebstore.google.com/detail/github-wiki-search/neadealkfeligebmmolcibhbcdfplhhg)
+
+[GitHub Wiki Search for FireFox](https://addons.mozilla.org/de/firefox/addon/github-wiki-search/)
+
+[GitHub Wiki Search for Safari](https://apps.apple.com/us/app/github-wiki-search/id1594190145)
+
 If you are looking for something specific us this searchbar on the right side:
 
 ![](https://i.imgur.com/LyFsMhm.png)
