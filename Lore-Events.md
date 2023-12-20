@@ -7,7 +7,7 @@ With some of the events you can interact and influence the outcome, and some are
 
 ## Ned Stark Execution 
 
-This event happens by **Day 1** and is non-interactable.
+This event happens by **Day 6** and is non-interactable.
 
 ## Renly Death Event 
 
