@@ -35,7 +35,7 @@ There are other dragons available via the cheat menu. Those dragons have the pre
 3. Open your inventory. On the left side, you can see all items available. Take the dragon you want.
 4. Repeat step 1, type in `config.cheat_mode 0` and hit enter!
 
-**Side Note: You may receive a dragon via other means if you use other mods like _Royal Armoury FIX_!**
+**Side Note: You may receive a dragon via other means if you use mods like _Royal Armoury FIX_!**
 
 
 
@@ -43,6 +43,9 @@ There are other dragons available via the cheat menu. Those dragons have the pre
 
 F = Breathe fire
 + (Numpad) = take flight (only in villages unless you have a flying variant)
+
 Hold Space (while looking up) = ascend
+
 Hold Space (while looking down) = descend
+
 Descend low enough and you’ll transition to the ground state automatically
