@@ -5,6 +5,9 @@ Lore Events are Realm of Thrones way of progressing a story and the world in a s
 With some of the events you can interact and influence the outcome, and some are just there to inform you what happens in the world. Currently, the following events are available:
 
 
+**WARNING!! DO NOT SAVE ON THE DAYS OF THE EVENTS AS WELL AS 1 - 2 DAYS AFTERWARDS! THERE IS A LOT OF SCRIPT AND CODE RUNNING IN THE BACKGROUND TO MAKE THE EVENTS HAPPEN, IF YOU FORCE THE GAME TO LOAD AT THAT POINT IT WILL CRASH!**
+
+
 ## Ned Stark Execution 
 
 This event happens by **Day 6** and is non-interactable.
