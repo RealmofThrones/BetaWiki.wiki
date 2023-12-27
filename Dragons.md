@@ -3,7 +3,7 @@ Dragons are a very rare Mount in Realm of Thrones. As of RoT 5.0, there are 4 Dr
 
 ## Daenerys Targaryen
 
-Daenerys is one of the sources where the player can get 3 dragons. You will encounter her just like any other lord or lady roaming the map. Where normal lords ride horses Daenerys rides one of her dragons into battle. Just like in the show, she'll have Drogon, Viserion, and Rhaegal. To acquire these 3 sought-after mounts the player will have to defeat her in battle and take her prisoner afterwards. Once that is accomplished the player can talk to her **OUTSIDE** a settlement and have the option to steal one of her 3 dragons. 
+Daenerys is one of the sources where the player can get 3 dragons. You will encounter her like any other lord or lady roaming the map. Where normal lords ride horses Daenerys rides one of her dragons into battle. Just like in the show, she'll have Drogon, Viserion, and Rhaegal. To acquire these 3 sought-after mounts the player will have to defeat her in battle and take her prisoner afterwards. Once that is accomplished the player can talk to her **OUTSIDE** a settlement and have the option to steal one of her 3 dragons. 
 You can repeat this process for another 2 times to get all 3. Remember that you can only do this **AFTER** you let her go again.
 
 Stealing her dragons will make Daenerys hate the player and she will likely declare war!
@@ -28,9 +28,21 @@ _**Maegor**_
 
 ## Cheat Menu
 
-There are other dragons available via the cheat menu. Those dragons have the prefix _flying_ and can in contrast to the other dragons also fly in battle. Those flying variants are not fully finished, hence why they are not normally available. You activate the cheat mode the following way:
+There are other dragons available via the cheat menu. Those dragons have the prefix _flying_ and can fly in battle in contrast to the other dragons. Those flying variants are not fully finished, hence why they are not normally available. You activate the cheat mode the following way:
 
 1. Open the in-game console (alt + tilde, that`s the button under ESC).
 2. Type in `config.cheat_mode 1` and hit enter.
 3. Open your inventory. On the left side, you can see all items available. Take the dragon you want.
 4. Repeat step 1, type in `config.cheat_mode 0` and hit enter!
+
+**Side Note: You may receive a dragon via other means if you use other mods like _Royal Armoury FIX_!**
+
+
+
+## Dragon Controls
+
+F = Breathe fire
++ (Numpad) = take flight (only in villages unless you have a flying variant)
+Hold Space (while looking up) = ascend
+Hold Space (while looking down) = descend
+Descend low enough and you’ll transition to the ground state automatically
