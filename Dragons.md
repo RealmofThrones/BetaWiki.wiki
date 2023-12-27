@@ -42,6 +42,7 @@ There are other dragons available via the cheat menu. Those dragons have the pre
 ## Dragon Controls
 
 F = Breathe fire
+
 _+_ (Numpad) = take flight (only in villages unless you have a flying variant)
 
 Hold Space (while looking up) = ascend
