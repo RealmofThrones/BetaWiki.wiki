@@ -41,12 +41,12 @@ There are other dragons available via the cheat menu. Those dragons have the pre
 
 ## Dragon Controls
 
-F = Breathe fire
+**F =** Breathe fire
 
-_+_ (Numpad) = take flight (only in villages unless you have a flying variant)
+**_+_ (Numpad) =** take flight (only in villages unless you have a flying variant)
 
-Hold Space (while looking up) = ascend
+**Hold Space (while looking up)** = ascend
 
-Hold Space (while looking down) = descend
+**Hold Space (while looking down)** = descend
 
-Descend low enough and you’ll transition to the ground state automatically
+**Descend low enough and you’ll transition to the ground state automatically!**
