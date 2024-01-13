@@ -1,4 +1,4 @@
-Unsullied are a type of melee unit one can recruit in the city of Meeren. In contrast to most other units the Unsullied don't get recruited from the normal recruitment screen, but they have a dedicated trader, Good Master Thorzak. Good Master Throzak walks around the city of Mereen and can be approached by the player to recruit 50 Unusllied for 50K gold at a time. Once the player has talked to the Good Master for the first time he can be directly interacted with via the city menu. 
+Unsullied are a type of melee unit one can recruit in the city of Meeren. In contrast to most other units the Unsullied don't get recruited from the normal recruitment screen, but they have a dedicated trader, Good Master Thorzak. Good Master Throzak walks around the city of Meereen and can be approached by the player to recruit 50 Unsullied for 50K gold at a time. Once the player has talked to the Good Master for the first time he can be directly interacted with via the city menu. 
 
 
 ![](https://i.imgur.com/OUZ3HyE.png)
