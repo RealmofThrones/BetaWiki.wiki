@@ -5,7 +5,9 @@ Braavos is a powerful and wealthy Free City located on a lagoon in the far north
 The Antaryon family is a wealthy trading family from the Free City of Braavos, known for their control of the shipping and maritime trade in the Narrow Sea. They are considered one of the mos powerful and influential of the Braavosi trading families, and have amassed a great fortune through their business venstures. The Antaryons are known for their fair hair and sea-green eyes.
 
 Current head of the House: Ferrego Antaryon
+
 Original owner of Settlement: Braavos
+
 Current owner of Settlement: Braavos
 
 ## Celeris
