@@ -1,8 +1,6 @@
 # Braavos
 Braavos is a powerful and wealthy Free City located on a lagoon in the far northwest of Essos. Founded by escaped slaves, Braavos is a city of canals, secret passages, and a rich, diverse population. It is governed by the Sealord and the city's ruling council, the keyholders. Home to the famous Iron Bank, Braavos holds significant financial influence over the Seven Kingdoms and other realms. The city is also known for its skilled swordsman and the mysterious House of Black and White, where the Faceless Men practice their deadly arts.
 
-![Braavos](https://imgur.com/a/Klrrmqb)
-
 ## Antaryon
 The Antaryon family is a wealthy trading family from the Free City of Braavos, known for their control of the shipping and maritime trade in the Narrow Sea. They are considered one of the mos powerful and influential of the Braavosi trading families, and have amassed a great fortune through their business venstures. The Antaryons are known for their fair hair and sea-green eyes.
 
@@ -38,9 +36,28 @@ Current head of the House: Luco Prestayn
 Original owner of Settlement: Iksa Keria
 
 Current owner of Settlement: Iksa Keria
+
 ## Volentin
+House Volentin is a noble house of the Braavosi.
+
+Current head of the House: Qarro Volentin
+
+Original owner of Settlement: Iksa Calo
+
+Current owner of Settlement: Iksa Calo
+
 # Dorne
+Dorne is the southernmost region of the Seven Kingdoms, characterized by its hot climate, arid deserts and sprawling mountains. Its people, known as the Dornish, are fiercely independent and have a long history of resistance against invaders. Despite being incorporated into the Seven Kingdoms centuries ago, the Dornish continue to maintain their distinct cultural identity, including their own language and customs. The ruling House Martell has long been the dominant power in Dorne, and they have managed to maintain their independence from the Iron Throne through strategic alliances and diplomacy. However, with the assassination of several Martell family members, Dorne has become embroiled in the engoing War of the Five Kings, and the future of the region is uncertain.
+
 ## Martell
+House Nymeros Martell of Sunspear, usually simply called House Martell, is one of the Great Houses of the Seven Kingdoms and the ruling House of Dorne. 'Nymeros' indicates 'of the line of Nymeria' reffering to the union of the Martells with the Rhoynish warrior queen Nymeria around 700 BC. The Prince of Dorne rules from Sunspear in southeastern Dorne. The Martells of old used a spear as their emblem, while Nymeria and her Rhoynar used the sun as theirs. When Nymeria wed Lord Mors Martell, the symbols were combined into a gold spear piercing a red sun on an orange field. Their words are Unbowed, Unbent, Unbroken. House Martell was founded by Morgan Martell, an Andal adventurer who settled between the mouth of the Greenblood and the Broken Arm during the coming of Andals to Dorne. Morgan led the defeat of the locad First Men, including Houses Wade and Shell, establishing his rule over a strip of land fifty leagues long and ten leagues wide. They did not rule as kings, but were cautious vassals of kings from Houses Jordayne, Allyrip,; a,d Yronwood, as well as petty kings of the Greenblood. At the time of the Rhoynish Wars, the Martells were one of the lesser ruling families of Dorne. At the time of the arrivel of the Rhoynish warrior queen Nymeria, around 700 BC, the lands of the Martells were dwarfed by those of House Yornwood. Mors Martell, the Losd of the Sandship, saw an opportunity in the arrival of the Rhoynar, and took Nymeria to wife. Combining their strength, the two managed to unite all of Dorne under their rule in Nymeria's War.
+
+Current head of the House: Doran Martell
+
+Original owner of Settlement: Sunspear, Planky Town
+
+Current owner of Settlement: Sunspear, Planky Town
+
 ## Blackmont
 ## Dayne
 ## Fowler
