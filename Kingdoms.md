@@ -14,11 +14,28 @@ Current owner of Settlement: Braavos
 The Celeris clan is a group of skilled horse breeders and riders from the Dothraki Sea. They are known for their expertise in breeding and training the fastest and strongest horses in the region, which they use to raid and conquer neighboring tribes. They are also skilled fighters and are feared by many in the region for their ferocity and their ability to strike quickly and unexpactedly.
 
 Current head of the House: Tago Celeris
+
 Original owner of Settlement: Rhyos
+
 Current owner of Settlement: Rhyos
 
 ## Fregar
+House Fregar, a prominent Braavosi noble house, sees Tormo Fregar as a potential successor to the Sealord Ferrego Antaryon. Tormo's strategic brilliance in battle has garnered him widespread recognition, making him a compelling figure in the intricate dance of power within Braavos. As the city anticipates a shift in leadership, House Fregar stands poised to play a pivotal role in shaping Braavos's future.
+
+Current head of the House: Tormo Fregar
+
+Original owner of Settlement: Bisa
+
+Current owner of Settlement: Bisa
+
 ## Prestayn
+House Prestayn, a noble Braavosi family, boasts tall towers along the western bank of the Long Canal, near the Palace of Truth. Recognized for managing the Chequy Port, they've diligently safeguarded the city, earning substantial rewards. Their influence extends to a northern island's tower-keep, and they possess the prestigious Valyrian Steel longsword, Shipbreaker.
+
+Current head of the House: Luco Prestayn
+
+Original owner of Settlement: Iksa Keria
+
+Current owner of Settlement: Iksa Keria
 ## Volentin
 # Dorne
 ## Martell
