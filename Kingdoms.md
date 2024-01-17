@@ -59,7 +59,22 @@ Original owner of Settlement: Sunspear, Planky Town
 Current owner of Settlement: Sunspear, Planky Town
 
 ## Blackmont
+House Blackmont of Blackmont is a major Dornish noble house. Their seat, Blackmont, is on the banks of the Torentine in the Red Mountains of Dorne. The Blackmonts have long fought against the marcher lords of the Dornish Marches in the north. King Benedict Blackmont was defeated in Nymeria's War and was one of the six Dornish kings sent to the Wall by Nymeria. The Blackmonts also unsuccessfully supported house Yronwood against House Nymeros Martell during the war.
+
+Current head of the House: Larra Blackmont
+
+Original owner of Settlement: Blackmont
+
+Current owner of Settlement: Blackmont
+
 ## Dayne
+House Dayne is a noble house from Starfall and High Hermitage in Dorne. They are among the principal houses sworn to House Martell. Te Sword of the Morning is a title given to a Dayne knight who is considered worthy of wielding the greatsword Dawn, a blade said to be created from the hearth of a falling star. Their blazon is a white sword and a falling star, crossing on a lavender background. Currently the young Eric Dayne is away serving as a squire to Lord Beric Dondarrion, which leaves Starfall under the care of Lady Allyria Dayne. A cadet branch of the family are the Daynes of High Hermitage and are led by Ser Gerold Dayne also known as the Darkstar
+
+Current head of the House: Eric Dayne
+
+Original owner of Settlemet: Starfall, High Hermitage
+
+Current owner of Settlement: Starfall
 ## Fowler
 ## Jordayne
 ## Manwoody
