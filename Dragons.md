@@ -12,7 +12,7 @@ Stealing her dragons will make Daenerys hate the player and she will likely decl
 
 ## Maegor
 
-With 5.0 RoT added another way to get 1 dragon. The player is now able to visit the city Mantary. Walking around town the player will encounter a NPC called Gimli who tells him about a stolen dragon egg and a Valiryan man with that same egg. Walking a bit more around town you will encounter Maegor. If the player has already talked to Gimli he can challenge Maegot to a duel. Winning that duel awards the player with the red dragon. 
+With 5.0 RoT added another way to get 1 dragon. The player is now able to visit the city Mantarys. Walking around town the player will encounter a NPC called Gimli who tells him about a stolen dragon egg and a Valiryan man with that same egg. Walking a bit more around town you will encounter Maegor. If the player has already talked to Gimli he can challenge Maegot to a duel. Winning that duel awards the player with the red dragon. 
 
 **BEWARE!** You only have **one** chance to beat him, should you lose he will **leave that save forever**, so be prepared or make sure to save! That fight is extremely hard since you will have to fight him in civilian gear while he has full armor and a 2H sword!
 
