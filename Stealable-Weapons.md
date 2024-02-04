@@ -1,4 +1,4 @@
-###  **Some of the more Unique weapons are stealable from notable characters. The stealable weapons include:**
+###  **Some of the more Unique weapons are stealable from notable characters. To steal a weapon capture the Lord or Lady in question and then talk to them. There will be a new dialog option available. The stealable weapons include:**
 
 
 ***
