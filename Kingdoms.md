@@ -72,10 +72,19 @@ House Dayne is a noble house from Starfall and High Hermitage in Dorne. They are
 
 Current head of the House: Eric Dayne
 
-Original owner of Settlemet: Starfall, High Hermitage
+Original owner of Settlement: Starfall, High Hermitage
 
 Current owner of Settlement: Starfall
+
 ## Fowler
+House Fowler of Skyreach in Dorne, known as the "Warden of the Prince's Pass," traces its lineage to First Men kings who ruled Stone and Sky. Engaging in historical conflicts with marcher lords and participating in events like King Ferris Fowler's unsuccessful expedition to the Reach. Following the defeat of King Garrison Fowler, who was then exiled to the Night's Watch, the Fowlers later sided with the Martells against the Yronwoods in Nymeria's War. Noteworthy events include their participation in the First Dornish War, where Lord Fowler led a Dornish host, burning Nightsong, and facing Targaryen retaliation with dragons attacking Skyreach. Lord Fowler was ultimately murdered for the ransom on his head.
+
+Current head of the House: Franklyn Fowler
+
+Original owner of Settlement: Skyreach
+
+Current owner of Settlement: Skyreach
+
 ## Jordayne
 ## Manwoody
 ## Qorgyle
