@@ -78,6 +78,7 @@ Current owner of Settlement: Starfall
 
 ## Fowler
 House Fowler of Skyreach in Dorne, known as the "Warden of the Prince's Pass," traces its lineage to First Men kings who ruled Stone and Sky. Engaging in historical conflicts with marcher lords and participating in events like King Ferris Fowler's unsuccessful expedition to the Reach. Following the defeat of King Garrison Fowler, who was then exiled to the Night's Watch, the Fowlers later sided with the Martells against the Yronwoods in Nymeria's War. Noteworthy events include their participation in the First Dornish War, where Lord Fowler led a Dornish host, burning Nightsong, and facing Targaryen retaliation with dragons attacking Skyreach. Lord Fowler was ultimately murdered for the ransom on his head.
+Their words are: 'Let Me Soar'.
 
 Current head of the House: Franklyn Fowler
 
@@ -86,6 +87,14 @@ Original owner of Settlement: Skyreach
 Current owner of Settlement: Skyreach
 
 ## Jordayne
+House Jordayne of the Tor is one of the principal noble houses of Dorne. The Tor is situated on the southern coast of the Sea of Dorne. Their blazon is a golden quill on a checkered dark and light green. House Jordayne was founded during the coming of the Andals to Dore along with Houses Allyrion, Martell, Qorgyle, Santagar, House Uller and Vaith. At some point House Martell bent the knee to the Jordayne kings. By the time of Nymeria's War, House Jordayne was among the bannermen of King Yorick Yronwood, and they fought against Lord Mors Martell and his Rhoynar allies. During the first couple of years of the First Dornish War, King Aegon I Targaryen captured several Dornish castles, including the Tor, whose steward surrendered the castle peacefully to Aegon a short time after the death of Lord Jordayne. The Dornishmen quickly recaptured the castle in Aegon's absence. In 8 AC, Queen Visenya Targaryen mounted on Vhagar, burned Sunspear, Lemonwood, Ghost Hill and the Tor in retaliation for the Dornishmen's actions against the stormlands earlier that year.
+Their words are:'Let it be written'.
+
+Current head of the House: Trebor Jordayne
+
+Original owner of Settlement: The Tor
+
+Current owner of Settlement: The Tor
 ## Manwoody
 ## Qorgyle
 ## Toland
