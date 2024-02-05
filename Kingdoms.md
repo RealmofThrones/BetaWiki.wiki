@@ -104,7 +104,15 @@ Current head of the House: Dagos Manwoody
 Original owner of Settlement: Kingsgrave
 
 Current owner of Settlement: Kingsgrave
+
 ## Qorgyle
+House Qorgyle of Sandstone is a noble house from Sandstone, located in the dunes of western Dorne. They are among the prncipal bannermen sworn to House Martell of unexplored Dornish deserts, setlling in the deep dunes and sands of Dorne, fortifying the only well for fifty leagues around. By the time of Nymeria's War, the Qorgyles were bannermen of House Yronwood. The Qorgyles supported King Yorick V Yronwood in his unsuccessful war against Lord Mors Martell and Princess Nymeria. Following the war, the Qorgyles became vassals of House Martell.
+
+Current head of the House: Quentyn Qorgyle
+
+Original owner of Settlement: Sandstone
+
+Current owner of Setllement: Sandstone
 ## Toland
 ## Uller
 ## Vaith
