@@ -95,7 +95,15 @@ Current head of the House: Trebor Jordayne
 Original owner of Settlement: The Tor
 
 Current owner of Settlement: The Tor
+
 ## Manwoody
+House Manwoody, an ancient Dornish noble house, holds the strategic seat of Kingsgrave in the Prince's Pass. Their banner features a white skull with a golden crown on a black field, though their motto is unspecified. The house's origin is tied to the founder slaying a King of the Reach, as reflected in their arms and castle name. King Albin Manwoody claimed dominion over the Red Mountains but was defeated by Rhoynar warrior queen Nymeria and Prince Mors Martell, leading to his exile to the Wall. Ser Michael Manwoody later served at court with Princess Myriah Martell and became a trusted servant to King Daeron II, ultimately marrying Princess Elaena Targaryen.
+
+Current head of the House: Dagos Manwoody
+
+Original owner of Settlement: Kingsgrave
+
+Current owner of Settlement: Kingsgrave
 ## Qorgyle
 ## Toland
 ## Uller
