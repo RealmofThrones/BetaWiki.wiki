@@ -51,8 +51,8 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ### **Step 8:** Launch the game and activate the mods in the Launcher! The RoT modules are automatically in the correct order! Always load RoT at the bottom of your loadorder!
 
-![](https://i.imgur.com/4sY93D3.png)
-![](https://i.imgur.com/rzuVoOF.png)
+![](https://i.imgur.com/1MNRpI2.png)
+![](https://i.imgur.com/eQntQ40.png)
 
 
 
