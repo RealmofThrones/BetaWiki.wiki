@@ -69,6 +69,6 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ### Step 4: Select the required version from the drop-down menu!
 
-![](https://i.imgur.com/X5uhjVk.png)
+![](https://i.imgur.com/hBosY9h.png)
 
 **Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also, check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
