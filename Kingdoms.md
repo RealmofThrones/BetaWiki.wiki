@@ -122,7 +122,15 @@ Current ruler of the House: Nymella Toland
 Original owner of Settlement: Ghost Hill
 
 Current owner of Settlement: Ghost Hill
+
 ## Uller
+House Uller is one of the great nobles houses in Dorne. Their keep, the Hellholt is in the middle of the Dornish desert, and they are reputed to be impulsive and unpredictable. The Ullers were Andal adventurers who settled along the Brimstone. The Hellholt is named after an event in which rivals were invited to the castle, locked within and burned to death. This action inspired the Uller's arms. The Ullerst supported House nymeros Martell against House Yornwood during Nymeria's War. After the death of her first husband, Nymeria was to Lord Uller and then to Ser Davos Dayne, her final husband. Their arms are rayonne yellow over crimson.
+
+Current ruler of the House: Harmen Uller
+
+Original owner of Settlement: Hellholt
+
+Current owner of Settlement: Hellholt
 ## Vaith
 ## Wyl
 ## Yronwood
