@@ -16,7 +16,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 5. Get the newest version of [UIExtender](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102?tab=files)!
 
-6. Make sure your game is on the correct game version! If you don't know how to change game versions scroll further down! (Currently 1.2.7)
+6. Make sure your game is on the correct game version! If you don't know how to change game versions scroll further down! (Currently 1.2.9)
 
 7. Make sure you have software to open archive files. We strongly recommend [7zip](https://7-zip.org)!
 
