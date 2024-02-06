@@ -131,8 +131,25 @@ Current ruler of the House: Harmen Uller
 Original owner of Settlement: Hellholt
 
 Current owner of Settlement: Hellholt
+
 ## Vaith
+House Vaith of the Red Dunes is a Dornish noble house with its seat at Vaith along the Vaith River. They bear a semi-canon sigil of three black leopards on a yellow pile on orange. Notable historical events include their involvement in the War of Conquest and the First Dornish War. Lord Vaith pledged loyalty to King Daeron I Targaryen. Cassella Vaith was a mistress of King Aegon IV Targaryen, and an "Old Lady Vaith" was reputedly mad during the reign of King Aerys I Targaryen.
+
+Current ruler of the House: Daeron Vaith
+
+Original owner of Settlement: Vaith
+
+Current owner of Settlement: Vaith
+
 ## Wyl
+House Wyl of the Boneway is a prominent Dornish house sworn to House Martell. Their sigil, a black adder biting a heel on yellow, symbolizes their fierce defense against northern invaders. They are known for their strategic tunnels beneath their castle. Notable for their role in conflicts, including ambushing Lord Orys Baratheon's forces during the First Dornish War and committing infamous acts during conflicts like the brutal events at Ser Jon Cafferen's wedding. They've also been involved in historical events such as the killing of Ser Steffon Connington and imprisoning Prince Aemon Targaryen during the conquest of Dorne.
+
+Current ruler of the House: Wyland Wyl
+
+Original owner of Settlement: Wyl
+
+Current owner of Settlement: Wyl
+
 ## Yronwood
 # Dothraki Horde
 ## Pono
