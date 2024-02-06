@@ -65,7 +65,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ### Step 3: Go to _Betas_.
 
-![](https://i.imgur.com/2Fz3HnK.png)
+![](https://i.imgur.com/G0sksy3.png)
 
 ### Step 4: Select the required version from the drop-down menu!
 
