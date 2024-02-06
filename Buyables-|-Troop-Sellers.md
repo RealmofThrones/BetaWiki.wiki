@@ -67,5 +67,25 @@ Unsullied are a single rank, single unit troop.
 
 ![](https://i.imgur.com/3lZuRng.png)
 
+## Golden Company
+
+The Golden Company are units the player can recruit from Brendel Byrne in the tavern of Volantis.
+
+### Recruiting
+
+If the player approaches Brendel in the tavern of Volantis he can buy Golden Company recruits for 200/recruit. After that, they are upgradeable like every other unit.
+
+![](https://i.imgur.com/72ROOAU.png)
+
+With RoT 5.1 the player now has the option to choose how many Golden Company recruits he wants to buy!
+
+![](https://i.imgur.com/djzpeM8.png)
+
+### Troop Tree
+
+The Golden Company is upgradeable to all three unit types. Melee, range, and cavalry.
+
+![](https://i.imgur.com/8XGVXRV.png)
+
 # Pro Tips:
 **1:** If you don't want to look for any of them you can use the command `rot.unlock_town_traders` while in cheat mode to unlock all their options in their respective towns.
