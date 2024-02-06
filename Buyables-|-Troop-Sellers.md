@@ -53,7 +53,7 @@ Unsullied are a type of melee unit one can recruit in the city of Astapor. In co
 
 ### Recruiting
 
-Good Master Throzak can be found inside of the Astapor Keep and can be approached by the player to recruit 50 Unsullied for 50K gold at a time. Once the player has talked to the Good Master for the first time, he can be directly interacted with via the city menu. 
+Good Master Throzak can be found inside of the Astapor Keep and can be approached by the player to recruit Unsullied for their army at 1K/each. Once the player has talked to the Good Master for the first time, he can be directly interacted with via the city menu. 
 
 ![](https://i.imgur.com/OUZ3HyE.png)
 
