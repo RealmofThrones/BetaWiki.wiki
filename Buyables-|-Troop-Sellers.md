@@ -31,6 +31,10 @@ If the player has already talked to him he can access his dialogue option via th
 
 ![Mag Mar Tun Doh Weg](https://i.imgur.com/ZKnIEU7.png)
 
+With RoT 5.1 the player now has the option to choose how many giants he wants to buy!
+
+![](https://i.imgur.com/xF5OTOw.png)
+
 
 
 
@@ -44,11 +48,24 @@ Giants have two possible upgrade paths, melee and range.
 
 ## Unsullied 
 
-Unsullied are a type of melee unit one can recruit in the city of Astapor. In contrast to most other units the Unsullied don't get recruited from the normal recruitment screen, but they have a dedicated trader, Good Master Thorzak. Good Master Throzak can be found inside of the Astapor Keep and can be approached by the player to recruit 50 Unsullied for 50K gold at a time. Once the player has talked to the Good Master for the first time, he can be directly interacted with via the city menu. 
+Unsullied are a type of melee unit one can recruit in the city of Astapor. In contrast to most other units the Unsullied don't get recruited from the normal recruitment screen, but they have a dedicated trader, Good Master Thorzak. 
 
+
+### Recruiting
+
+Good Master Throzak can be found inside of the Astapor Keep and can be approached by the player to recruit 50 Unsullied for 50K gold at a time. Once the player has talked to the Good Master for the first time, he can be directly interacted with via the city menu. 
 
 ![](https://i.imgur.com/OUZ3HyE.png)
 
+With RoT 5.1 the player now has the option to choose how many Unsullied he wants to buy!
+
+![](https://i.imgur.com/pO4FUA1.png)
+
+### Troop Tree
+
+Unsullied are a single rank, single unit troop.
+
+![](https://i.imgur.com/3lZuRng.png)
 
 # Pro Tips:
 **1:** If you don't want to look for any of them you can use the command `rot.unlock_town_traders` while in cheat mode to unlock all their options in their respective towns.
