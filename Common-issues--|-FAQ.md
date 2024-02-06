@@ -10,6 +10,7 @@ ______________________________
 ANSWER: Nexus or ModDB. 
 
 Nexus: https://www.nexusmods.com/mountandblade2bannerlord/mods/2907
+
 ModDB: https://www.moddb.com/mods/realm-of-thrones 
 
 ______________________________
@@ -22,7 +23,7 @@ ______________________________
 
 4. How do I install the mod?
 
-***ANSWER: Check out #installation-resources on our discord for guides on how to download and install Realm of Thrones. There is also an installation guide in this wiki!
+***ANSWER: Check out #installation-resources on our discord for guides on how to download and install Realm of Thrones. There is also an [Installation Guide](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Installation-Guide) in this wiki!
 
 ______________________________
 
