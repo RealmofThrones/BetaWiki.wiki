@@ -25,15 +25,15 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ## **Now to the actual installation part!**
 
-### **Step 1:** Right-click the file called "Realm of Thrones 5.1 for Bannerlord 1.2.9". Now select **extract**:
+### **Step 1:** Right-click the file called "Realm of Thrones 5.1 for Bannerlord 1.2.9.7z". Now select **extract**:
 
 ![](https://i.imgur.com/o3REwQy.png)
 
-### **Step 2:** Open the **FOLDER** called ROT 5.0 **for Bannerlord 1.2.6 Beta** you got out of the extract from Step 1. You should now see a folder called **Modules**!
+### **Step 2:** Open the **FOLDER** called ROT 5.1 you got out of the extract from Step 1. You should now see a folder called **Modules**!
 
 ![](https://i.imgur.com/9S2wLJw.png)
 
-### **Step 3:** Right-click that module's folder and hit copy!
+### **Step 3:** Right-click that Module's folder and hit copy!
 
 ### **Step 4:** Navigate to your Bannerlord installation path! Usually, it's _Steam\steamapps\common\Mount & Blade II Bannerlord_. You should now see something like this:
 
