@@ -173,4 +173,12 @@ Current owner of Settlement: Vaes Dothrak, Vaes Khadokh
 ## Forzho
 ## Heggo
 ## Jhago
+After Khal Drogo falls ill, Jhaqo becomes the second member of Drogo's khalasar to declare himself khal, leading a group of twenty thousand riders. Mago becomes one of his bloodriders. Before leaving, Mago steals Eroeh, a girl protected by Daenerys Targaryen, and rapes her before giving her to Jhaqo and six other men to rape. The girl's throat is then slit. Upon learning of Eroeh's fate, Daenerys vows that Jhaqo and Mago will face consequences for their crime.
+
+Current ruler of the House: Khal Pono
+
+Original owner of Settlement: Vaes Diaf
+
+Current owner of Settlement: Vaes Diaf
+
 ## Moro
