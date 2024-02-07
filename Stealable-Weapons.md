@@ -8,51 +8,99 @@
 
 stealable from _Renly Baratheon_
 
-### **Roose Bolton's Sword** stealable from _Roose Bolton_
+### **Roose Bolton's Sword:** s
 
-### **Brightroar** stealable from _Tywin Lannister_
+tealable from _Roose Bolton_
 
-### **Barristan Selmy's Sword** stealable from _Barristan Selmy_
+### **Brightroar:** 
 
-### **Red Rain** stealable from _Hilmar Drumm_
+stealable from _Tywin Lannister_
 
-### **Lady Forlorn** stealable from _Lynn Corbray_
+### **Barristan Selmy's Sword:** 
 
-### **Vigilance** stealable from _Baelor Hightower_
+stealable from _Barristan Selmy_
 
-### **Heartsbane** stealable from _Randyll Tarly_
+### **Red Rain:** 
 
-### **Weirwood Bow** stealable from _Ygritte_
+stealable from _Hilmar Drumm_
 
-### **Blackfyre** stealable from _Aegon Targaryen_
+### **Lady Forlorn:** 
 
-### **Red Viper's Spear** stealable from _Oberyn Martell_
+stealable from _Lynn Corbray_
 
-### **Celtigar Valyrian Steel Axe** stealable from _Arthor Celtigar_
+### **Vigilance:** 
 
-### **Darksister** stealable from _Daenerys Targaryen_
+stealable from _Baelor Hightower_
 
-### **Lightbringer** stealable from _Stannis Baratheon_
+### **Heartsbane:** 
 
-### **Dawn** stealable from _Edric Dayne_
+stealable from _Randyll Tarly_
 
-### **Widows Wail** stealable from _Joffrey Baratheon_
+### **Weirwood Bow:** 
 
-### **Nightfall** stealable from _Harras Harlaw_
+stealable from _Ygritte_
 
-### **Sword of the Mountain** stealable from _Gregor Clegain_
+### **Blackfyre:** 
 
-### **Oathkeeper** stealable from _Brienne of Tarth_
+stealable from _Aegon Targaryen_
 
-### **Robert Baratheon's Hammer** stealable from _Robert Baratheon_
+### **Red Viper's Spear:** 
 
-### **Ice** stealable from _Robb Stark_
+stealable from _Oberyn Martell_
 
-### **Spear of the Unsullied** stealable from _Greyworm_
+### **Celtigar Valyrian Steel Axe:** 
 
-### **Longclaw** stealable from _Jon Snow_
+stealable from _Arthor Celtigar_
 
-### **Truth** stealable from _Tregar Ormollen_
+### **Darksister:** 
 
-### **Lamentation** stealable from _Yohn Royce_
+stealable from _Daenerys Targaryen_
+
+### **Lightbringer:** 
+
+stealable from _Stannis Baratheon_
+
+### **Dawn:** 
+
+stealable from _Edric Dayne_
+
+### **Widows Wail:** 
+
+stealable from _Joffrey Baratheon_
+
+### **Nightfall:** 
+
+stealable from _Harras Harlaw_
+
+### **Sword of the Mountain:** 
+
+stealable from _Gregor Clegain_
+
+### **Oathkeeper:** 
+
+stealable from _Brienne of Tarth_
+
+### **Robert Baratheon's Hammer:** 
+
+stealable from _Robert Baratheon_
+
+### **Ice:** 
+
+stealable from _Robb Stark_
+
+### **Spear of the Unsullied:** 
+
+stealable from _Greyworm_
+
+### **Longclaw:** 
+
+stealable from _Jon Snow_
+
+### **Truth:** 
+
+stealable from _Tregar Ormollen_
+
+### **Lamentation:** 
+
+stealable from _Yohn Royce_
 
