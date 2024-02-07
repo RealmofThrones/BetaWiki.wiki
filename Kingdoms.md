@@ -160,6 +160,8 @@ Original owner of Settlement: Yronwood
 Current owner of Settlement: Yronwood
 
 # Dothraki Horde
+The Dotraki are a nomadic people who roam the vast grasslands of Essos on horseback, known as the Dothtraki Sea. They live by a strict code of honor, valuing strenght, courage, and skill in battle above all else. These horse lords are organized into tribes called khalasars, each led by a powerful chieftain known as a khal. The Dotraki are feared throughout Essos for their fierce warrior culture and their penchant for pillaging and plundering the lands they conquer. They are not interested in the trappings of civilization, preferring their traditional way of life on the open plains. The nomadic lifestyle has led the Dothraki being notoriously disorganized and prone to infighting among various khalasars.
+
 ## Pono
 The Pono are a tribe of the Dothraki people, a nomadic group that roams the grasslands of Essos. The Pono are known for their skilled riders and their fierce warriors. They are often hired as mercenaries by various factions in Essos, and have a reputation for being difficult to control. Despite their violent nature, the Pono have a strong sense of honor and loyalty to their tribe and its leaders.
 
@@ -170,7 +172,17 @@ Original owner of Settlement: Vaes Dothrak, Vaes Khadokh
 Current owner of Settlement: Vaes Dothrak, Vaes Khadokh
 
 ## Chovaqqo
+
+
 ## Forzho
+The Forzho are a Dothraki khalasar that follow the ancient ways of the Dothraki. They do not use weapons made of metal, but instead fiht with weapons made of bone and stone. They are led by Khal Forzho. They are very traditional in their ways, even more then other Khalasars.
+
+Current ruler of the House: Khal Forzho
+
+Original owner of Settlement: Vaes Athijikhari
+
+Current owner of Settlement: Vaes Athijikhari
+
 ## Heggo
 ## Jhago
 After Khal Drogo falls ill, Jhaqo becomes the second member of Drogo's khalasar to declare himself khal, leading a group of twenty thousand riders. Mago becomes one of his bloodriders. Before leaving, Mago steals Eroeh, a girl protected by Daenerys Targaryen, and rapes her before giving her to Jhaqo and six other men to rape. The girl's throat is then slit. Upon learning of Eroeh's fate, Daenerys vows that Jhaqo and Mago will face consequences for their crime.
@@ -182,3 +194,10 @@ Original owner of Settlement: Vaes Diaf
 Current owner of Settlement: Vaes Diaf
 
 ## Moro
+The Moro are a Dothraki khalasar led by Khal Moro. Once they were loyal allies to Khal Drogo, but after his death, they became a separate khalasar. They are very traditional, when Daenerys was found by Moro, he did not wish to harm her. He did however brought her to Vaes Dothrak were Daenerys was given the chance to join the Dosh Khaleen.
+
+Current ruler of the House: Ko Moro
+
+Original owner of Settlement: Vaes Leisi
+
+Current owner of Settlement: Vaes Leisi
