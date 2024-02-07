@@ -151,8 +151,24 @@ Original owner of Settlement: Wyl
 Current owner of Settlement: Wyl
 
 ## Yronwood
+House Yronwood of Yronwood in Dorne, second only to the Martells, guards the Boneway. They once claimed the title High King of Dorne and are known as the Bloodroyal. Their motto is "We Guard the Way," and their blazon is a black portcullis grill over sand. They have a historic rivalry with House Fowler and complex ties to House Martell and the Targaryens. Proud of their heritage, they maintain power in Dorne, with the head of the house still called the Bloodroyal.
+
+Current ruler of the House: Anders Yronwood
+
+Original owner of Settlement: Yronwood
+
+Current owner of Settlement: Yronwood
+
 # Dothraki Horde
 ## Pono
+The Pono are a tribe of the Dothraki people, a nomadic group that roams the grasslands of Essos. The Pono are known for their skilled riders and their fierce warriors. They are often hired as mercenaries by various factions in Essos, and have a reputation for being difficult to control. Despite their violent nature, the Pono have a strong sense of honor and loyalty to their tribe and its leaders.
+
+Current ruler of the House: Khal Pono
+
+Original owner of Settlement: Vaes Dothrak, Vaes Khadokh
+
+Current owner of Settlement: Vaes Dothrak, Vaes Khadokh
+
 ## Chovaqqo
 ## Forzho
 ## Heggo
