@@ -3,7 +3,7 @@
 
 ## Version 5.0 just released and is currently available to EVERYONE! Join our [Discord](https://discord.gg/q4MPDPNk8k) for more information and be part of the community!
 
-In this wiki, you will find information on some of the in-game items and features of Realm of Thrones. This wiki will be a continuous work in progress. We will add to it as we see fit.
+In this wiki, you will find information on some of the in-game items and features of Realm of Thrones. This wiki will be a continuous work in progress. We will add to it as we see fit. 
 
 We recommend using this extension to make your life easier and GitHub Wikis searchable:
 
