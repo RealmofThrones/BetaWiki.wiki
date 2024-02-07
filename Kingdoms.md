@@ -218,5 +218,6 @@ Current owner of Settlement: Vaes Leisi
 
 # Dragonstone
 Dragonstone is a faction led by Stannis Baratheon, the younger brother of King Robert Baratheon, and the rightful heir to the Iron Throne following Robert's death. Stannis holds the formidable castle of Dragonstone, which was once the ancestral seat of House Targaryen. Known for his strict adherence to duty and justice, Stannis seeks to claim the Iron Throne and bring stability to the realm. Stannis has forsaken the gods of his House and chose the lord of Light as his God. Acccording to the Realm, his red priestess, Melisandra, has filled his head with lies. Believing he is the rightfull heir and the Prince that was promised, he seeks to gain the Iron Throne with his sword, lightbringer.
+His sigil is a crowned black stag's head contourny within a fiery red heart, showing the new religion of the kingdom. His words sound: 'Ours is the fury'.
  
 ## Baratheon, Stannis
