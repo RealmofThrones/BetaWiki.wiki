@@ -50,3 +50,7 @@
 
 **Longclaw** stealable from _Jon Snow_
 
+**Truth** stealable from _Tregar Ormollen_
+
+**Lamentation** stealable from __
+
