@@ -4,103 +4,103 @@
 ***
 
 
-### Renly's Sword: 
+### Renly's Sword 
 
 stealable from _Renly Baratheon_
 
-### Roose Bolton's Sword: 
+### Roose Bolton's Sword 
 
 stealable from _Roose Bolton_
 
-### Brightroar:
+### Brightroar
 
 stealable from _Tywin Lannister_
 
-### Barristan Selmy's Sword: 
+### Barristan Selmy's Sword 
 
 stealable from _Barristan Selmy_
 
-### Red Rain: 
+### Red Rain
 
 stealable from _Hilmar Drumm_
 
-### Lady Forlorn: 
+### Lady Forlorn
 
 stealable from _Lynn Corbray_
 
-### Vigilance: 
+### Vigilance
 
 stealable from _Baelor Hightower_
 
-### Heartsbane: 
+### Heartsbane
 
 stealable from _Randyll Tarly_
 
-### Weirwood Bow: 
+### Weirwood Bow
 
 stealable from _Ygritte_
 
-### Blackfyre:
+### Blackfyre
 
 stealable from _Aegon Targaryen_
 
-### Red Viper's Spear: 
+### Red Viper's Spear
 
 stealable from _Oberyn Martell_
 
-### Celtigar Valyrian Steel Axe: 
+### Celtigar Valyrian Steel Axe 
 
 stealable from _Arthor Celtigar_
 
-### Darksister: 
+### Darksister
 
 stealable from _Daenerys Targaryen_
 
-### Lightbringer: 
+### Lightbringer
 
 stealable from _Stannis Baratheon_
 
-### Dawn: 
+### Dawn
 
 stealable from _Edric Dayne_
 
-### Widows Wail: 
+### Widows Wail
 
 stealable from _Joffrey Baratheon_
 
-### Nightfall: 
+### Nightfall
 
 stealable from _Harras Harlaw_
 
-### Sword of the Mountain: 
+### Sword of the Mountain
 
 stealable from _Gregor Clegain_
 
-### Oathkeeper: 
+### Oathkeeper
 
 stealable from _Brienne of Tarth_
 
-### Robert Baratheon's Hammer: 
+### Robert Baratheon's Hammer
 
 stealable from _Robert Baratheon_
 
-### Ice: 
+### Ice
 
 stealable from _Robb Stark_
 
-### Spear of the Unsullied: 
+### Spear of the Unsullied
 
 stealable from _Greyworm_
 
-### Longclaw: 
+### Longclaw
 
 stealable from _Jon Snow_
 
-### Truth: 
+### Truth
 
 stealable from _Tregar Ormollen_
 
-### Lamentation: 
+### Lamentation
 
 stealable from _Yohn Royce_
 
