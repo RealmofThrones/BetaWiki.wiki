@@ -172,7 +172,13 @@ Original owner of Settlement: Vaes Dothrak, Vaes Khadokh
 Current owner of Settlement: Vaes Dothrak, Vaes Khadokh
 
 ## Chovaqqo
+Ko Chovaqqo is a leader of a warband of the Dothraki. In a Dothraki khalasar, a ko serves as a commander. They may have protection from a khas. When a khal dies without a clear successor, his kos may engage in conflict and establish their own khalasars.
 
+Current ruler of the House: Ko Chovaqqo
+
+Original owner of Settlement: Ashefa Athaozar
+
+Current owner of Settlement: Ashefa Athaozar
 
 ## Forzho
 The Forzho are a Dothraki khalasar that follow the ancient ways of the Dothraki. They do not use weapons made of metal, but instead fiht with weapons made of bone and stone. They are led by Khal Forzho. They are very traditional in their ways, even more then other Khalasars.
@@ -184,6 +190,14 @@ Original owner of Settlement: Vaes Athijikhari
 Current owner of Settlement: Vaes Athijikhari
 
 ## Heggo
+Ko Hoggo is a leader of a warband of the Dothraki. In a Dothraki khalasar, a ko serves as a commander. They may have protection from a khas. When a khal dies without a clear successor, his kos may engage in conflict and establish their own khalasars.
+
+Current ruler of the House: Ko Heggo
+
+Original owner of Settlement: Vaes Efe
+
+Current owner of Settlement: Vaes Efe
+
 ## Jhago
 After Khal Drogo falls ill, Jhaqo becomes the second member of Drogo's khalasar to declare himself khal, leading a group of twenty thousand riders. Mago becomes one of his bloodriders. Before leaving, Mago steals Eroeh, a girl protected by Daenerys Targaryen, and rapes her before giving her to Jhaqo and six other men to rape. The girl's throat is then slit. Upon learning of Eroeh's fate, Daenerys vows that Jhaqo and Mago will face consequences for their crime.
 
@@ -201,3 +215,8 @@ Current ruler of the House: Ko Moro
 Original owner of Settlement: Vaes Leisi
 
 Current owner of Settlement: Vaes Leisi
+
+# Dragonstone
+Dragonstone is a faction led by Stannis Baratheon, the younger brother of King Robert Baratheon, and the rightful heir to the Iron Throne following Robert's death. Stannis holds the formidable castle of Dragonstone, which was once the ancestral seat of House Targaryen. Known for his strict adherence to duty and justice, Stannis seeks to claim the Iron Throne and bring stability to the realm. Stannis has forsaken the gods of his House and chose the lord of Light as his God. Acccording to the Realm, his red priestess, Melisandra, has filled his head with lies. Believing he is the rightfull heir and the Prince that was promised, he seeks to gain the Iron Throne with his sword, lightbringer.
+ 
+## Baratheon, Stannis
