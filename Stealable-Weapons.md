@@ -4,7 +4,7 @@
 ***
 
 
-### **Renly's Sword** stealable from _Renly Baratheon_
+### **Renly's Sword** ### stealable from _Renly Baratheon_
 
 ### **Roose Bolton's Sword** stealable from _Roose Bolton_
 
