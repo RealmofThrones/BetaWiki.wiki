@@ -221,3 +221,13 @@ Dragonstone is a faction led by Stannis Baratheon, the younger brother of King R
 His sigil is a crowned black stag's head contourny within a fiery red heart, showing the new religion of the kingdom. His words sound: 'Ours is the fury'.
  
 ## Baratheon, Stannis
+House Baratheon of Dragonstone is a cadet branch of House Baratheon of Storm's End. Stannis Baratheon is the younger brother of the late King Robert Baratheon. Stannis is known for his stern and uncompromising sense of justice. He is also a devout worshipper of the Lord of Light, and it is said he has been granted magical powers by the God. Acccording to the Realm, his red priestess, Melisandra, has filled his head with lies. Believing he is the rightfull heir and the Prince that was promised, he seeks to gain the Iron Throne with his sword, lightbringer.
+His sigil is a crowned black stag's head contourny within a fiery red heart, showing the new religion of the kingdom. His words sound: 'Ours is the fury'.
+
+Current ruler of the House: Stannis Baratheon
+
+Original owner of Settlement: Dragonstone
+
+Current owner of Settlement: Dragonstone
+
+## Velaryon
