@@ -294,3 +294,12 @@ Current ruler of the House: Gerald Staunton
 Original owner of Settlement: Rook's Rest
 
 Current owner of Settlement: Rook's Rest
+
+## Massey
+House Massey of Stonedance, hailing from Massey's Hook in the crownlands, bears the ancient sigil of a triple spiral in red, green, and blue on a white field. Descended from the First Men, they once served as vassals to the Storm Kings but later broke away during the reign of King Durwald the Fat. Despite brief periods under Storm's End's dominion, their ancestral seat of Stonedance has remained a symbol of their independence and resilience.
+
+Current ruler of the House: Justin Massey
+
+Original owner of Settlement: Stonedance
+
+Current owner of Settlement: Stonedance
