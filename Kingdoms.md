@@ -231,3 +231,13 @@ Original owner of Settlement: Dragonstone
 Current owner of Settlement: Dragonstone
 
 ## Velaryon
+House Velaryon of Driftmark rules the island of Driftmark, the largest island of Blackwater Bay in the crownlands. They are known for their large fleet and ability to rule the seas. Their castles include Driftmark and High Tide. The head of House Velaryon is titled Lord of the Tides and Master of Driftmark. The Velaryons are sworn to Dragonstone. Their arms depict a silver seahorse on a green sea. Their words are 'The Old, the True, the Brave'. House Velaryon, is like the Targaryens of Valyrian descent, and its member often have Valyrian features, such as silver hair, purple eyes and pale skin. It is traditional for the sons of House Velaryon to be given a taste of a seafarer's life when young. The positions of maaster of ships and lord admiral are often filled by a member of House Velaryon, as the family provides most of the royal fleet. Lord Stannis Baratheon has, with the Velaryons, one of the largest fleets of the Seven Kingdoms and with it, threatens to invade Kings' Landing.
+
+Current ruler of the House: Monford Velaryon
+
+Original owner of Settlement: Driftmark, High Tide
+
+Current owner of Settlement: Hull
+
+## Seaworth
+
