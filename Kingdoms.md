@@ -261,3 +261,18 @@ Current owner of Settlement: Sharp point
 
 ## Celtigar
 House Celtigar of Claw Isle, historically sworn to Dragonstone, bears the emblem of red crabs on a white field. Descended from Valyrian blood, they once held influence at court. Despite claiming Crackclaw Point, the inhabitants reject their authority, liberated by Queen Visenya Targaryen during Aegon's Conquest. During the Dance of Dragons, Lord Bartimos Celtigar sat on the black council as master of coin to Queen Rhaenyra Targaryen. Known for their rumored wealth, including treasures and exotic possessions, House Celtigar's history is intertwined with royal intrigue, as seen during the Dance of the Dragons.
+
+Current ruler of the House: Ardrian Celtigar
+
+Original ruler of Settlement: Crackclaw Point, Claw Isle
+
+Current owner of Settlement: Claw Isle
+
+## Fell
+House Fell of Felwood, sworn to Storm's End, bears arms of a white crescent moon above a black field, divided by a green field with a line of sprucetrees. Throughout history, they've been embroiled in Westerosi conflicts, from Aegon's Conquest to Robert's Rebellion. During Aegon's Conquest, Lords Fell, Errol and Buckler ambushed Orys Baratheon's host as he crossed the Wendwater. The lords later hid in the kingswood, but Rhaenys Targaryen set the forests ablaze with Meraxes. At the beginning of Robert's Rebellion, lord Fell remained loyal to the Iron Throne and together with Lords Grandison and Cafferen planned to join their forces to bring Lord Robert Baratheon's head to King Aerys II Targaryen. Robert defeated them in three battles at Summerhall, slaying Lord Fell in single combat and capturing his son Silveraxe who turned to Robert's side afterwards.
+
+Current ruler of the House: Harwood Fell
+
+Original rules of Settlement: Felwood
+
+Current owner of Settlement: Felwood
