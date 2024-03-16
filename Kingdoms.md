@@ -264,7 +264,7 @@ House Celtigar of Claw Isle, historically sworn to Dragonstone, bears the emblem
 
 Current ruler of the House: Ardrian Celtigar
 
-Original ruler of Settlement: Crackclaw Point, Claw Isle
+Original owner of Settlement: Crackclaw Point, Claw Isle
 
 Current owner of Settlement: Claw Isle
 
@@ -273,6 +273,24 @@ House Fell of Felwood, sworn to Storm's End, bears arms of a white crescent moon
 
 Current ruler of the House: Harwood Fell
 
-Original rules of Settlement: Felwood
+Original owner of Settlement: Felwood
 
 Current owner of Settlement: Felwood
+
+## Brune
+House Brune of Brownhollow, knights from Crackclaw Point, bear arms of a brown bear paw within a double brown tressure on white. Renowned for their legendary champions, they sided with Rhaenyra Targaryen during the Dance of the Dragons and fought alongside Rhaegar Targaryen at the Battle of the Trident. Despite their history, they remain enigmatic, as seen in their rejection of distant kin like Lothor Brune.
+
+Current ruler of the House: Eustace Brune
+
+Original owner of Settlement: Dyre Den, Brownhollow
+
+Current owner of Settlement: Dyre Den
+
+## Staunton
+House Staunton of Rook's Rest, a noble house from the crownlands, bears arms of two black wings on a white fess over checkered black and grey. Throughout history, they've stood loyal to various Targaryen rulers, enduring tragedy and serving faithfully. From supporting Prince Jaehaerys during Maegor's reign to backing Princess Rhaenyra during the Dance of the Dragons, their legacy is marked by loyalty and sacrifice.
+
+Current ruler of the House: Gerald Staunton
+
+Original owner of Settlement: Rook's Rest
+
+Current owner of Settlement: Rook's Rest
