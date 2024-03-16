@@ -248,3 +248,16 @@ Original owner of Settlement: Cape Wrath
 
 Current owner of Settlement: Cape Wrath
 
+## Bar Emmon
+
+House Bar Emmon of Sharp Point, sworn to Dragonstone, boasts a rich history intertwined with Westerosi politics. Their emblem, a leaping blue swordfish on fretty silver on white, symbolizes their lineage. Founded by Togarion Bar Emmon during the Andal invasion, they later aligned with House Targaryen, forsaking their ties to House Durrandon. Throughout history, they supported Targaryen rulers, offering counsel and loyalty in times of strife.
+Despite facing setbacks, such as the reclaiming of Massey's Hook by the stormlands, House Bar Emmon's commitment to their liege remains unyielding, making them a stalwart presence in the tumultuous landscape of Westerosi nobility.
+
+Current ruler of the House: Denis bar Emmon
+
+Original owner of Settlement: Sharp point
+
+Current owner of Settlement: Sharp point
+
+## Celtigar
+House Celtigar of Claw Isle, historically sworn to Dragonstone, bears the emblem of red crabs on a white field. Descended from Valyrian blood, they once held influence at court. Despite claiming Crackclaw Point, the inhabitants reject their authority, liberated by Queen Visenya Targaryen during Aegon's Conquest. During the Dance of Dragons, Lord Bartimos Celtigar sat on the black council as master of coin to Queen Rhaenyra Targaryen. Known for their rumored wealth, including treasures and exotic possessions, House Celtigar's history is intertwined with royal intrigue, as seen during the Dance of the Dragons.
