@@ -240,4 +240,11 @@ Original owner of Settlement: Driftmark, High Tide
 Current owner of Settlement: Hull
 
 ## Seaworth
+House Seaworth of Cape Wrath, sworn to House Baratheon of Dragonstone, arose from Davos's heroic smuggling during Robert's Rebellion. Davos's bravery earned him knighthood and lands, though his past left him marked by sacrifice. Their sigil, a black ship with onion-adorned sails on pale grey, symbolizes their valor and resourcefulness. For his years of smuggling, however, Davos lost joints on his left hand as a way of punishment. Davos is known for his loyalty to Stannis, and the resourcefulness to convince other houses to do the same. Davos even convinced the pirate, Salladhor Saan, to join the cause.
+
+Current ruler of the House: Davos Seaworth
+
+Original owner of Settlement: Cape Wrath
+
+Current owner of Settlement: Cape Wrath
 
