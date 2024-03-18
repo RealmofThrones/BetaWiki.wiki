@@ -11,7 +11,7 @@ Original owner of Settlement: Braavos
 Current owner of Settlement: Braavos
 
 ## Celeris
-The Celeris clan is a group of skilled horse breeders and riders from the Dothraki Sea. They are known for their expertise in breeding and training the fastest and strongest horses in the region, which they use to raid and conquer neighboring tribes. They are also skilled fighters and are feared by many in the region for their ferocity and their ability to strike quickly and unexpactedly.
+The Celeris clan is a group of skilled horse breeders and riders from the Dothraki Sea. They are known for their expertise in breeding and training the fastest and strongest horses in the region, which they use to raid and conquer neighboring tribes. They are also skilled fighters and are feared by many in the region for their ferocity and their ability to strike quickly and unexpectedly.
 
 Current head of the House: Tago Celeris
 
