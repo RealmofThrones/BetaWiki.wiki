@@ -3,6 +3,7 @@ Welcome to the feature spotlight page! This page will contain info about certain
 # Races and Custom Races
 
 These are what you personally are able to play as.
+Currently this is for male only, potentially in the future you will be able to play any of them as a female.
 
 ## Giants
 
