@@ -44,4 +44,9 @@ This event happens by **Day 260** and is non-interactable.
 
 ## Daenerys Targaryen Invasion 
 
-This event happens by **Day 450** and is non-interactable.
+This event happens by **Day 450** and is interactable.
+
+<details> 
+  <summary>Click here for the interaction option.</summary>
+   <p>If Daenerys is either dead or her kingdom is destroyed, she will not invade. </p> 
+</details>
