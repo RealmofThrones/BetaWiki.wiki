@@ -332,3 +332,26 @@ Original owner of Settlement: Thenn
 
 Current owner of Settlement: Thenn
 
+##Ice River Clan
+The ice-river clans are perpetually at war with the sled-riders of the Frozen Shore. Located further north of the Frozen Shore and west of the Frostfangs, they inhabit one of the most isolated and inhospitable areas beyond the Wall. In this true arctic wasteland, where rivers are frozen and there are no woods, plants, or animals, survival is harsh. Unlike the sled-riders who fish from the sea, the ice-river clans must raid other tribes, typically the men of the Frozen Shore, and are known cannibals.
+
+Even among wildlings, they are seen as savages, wild and barely cultured, but fierce warriors. It is a testament to Mance Rayder's negotiation skills that he managed to broker peace between the ice-river clans and the sled-riders, uniting them to march together in his army.
+
+Current ruler of the House: Tormund Giantsbane
+
+Original owner of Settlement: Fist of the First Men
+
+Current owner of Settlement: Fist of the First Men
+
+##Dogshead
+Harma, a feared Free Folk raider, had previously fought Rattleshirt until Mance Rayder made peace, making them both captains. Harma and her brother Halleck dislike Mance but joined his march south. Harma leads the vanguard and is present at the Fist of the First Men, witnessing the aftermath of a massacre by the army of the dead.
+
+During the wildling invasion, she is seen at Woodswatch-by-the-Pool and later returns to Mance’s main army. In the Battle Beneath the Wall, Harma urges Mance to kill Jon Snow, but their negotiations are interrupted. Harma is killed in battle against Stannis Baratheon's forces, and her head is placed on a spike.
+
+Halleck bends the knee to Stannis with fewer than 1,000 wildlings and settles in Mole's Town. He and other wildlings later join Jon Snow's defense of the Wall, reasoning that if they could fight for Mance despite disliking him, they can do the same for Jon. This convinces many of Harma's followers to join them at Castle Black.
+
+Current ruler of the House: Harma Dogshead
+
+Original owner of Settlement: Hardhome
+
+Current owner of Settlement: Hardhome
