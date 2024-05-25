@@ -383,3 +383,14 @@ Original owner of Settlement: Frozen Shore
 
 Current owner of Settlement: Frozen Shore
 
+#House Targaryen
+House Targaryen is a noble family of Valyrian descent, known for their dragons and silver hair. They originally hailed from the destroyed Valyria but established their rule in Westeros after Aegon the Conqueror unified the Seven Kingdoms. The Targaryens maintained their reign for nearly 300 years, characterized by their practice of incestuous marriages to preserve their bloodline. Their seat is the Iron Throne in King's Landing, and their house words are "Fire and Blood." Despite being overthrown in Robert's Rebellion, the Targaryen legacy endures through the last surviving members, Daenerys Targaryen and, later revealed, Jon Snow.
+
+##Targaryen
+House Targaryen, known for their dragons and silver hair, is a noble family of Valyrian descent. They ruled Westeros for nearly 300 years after Aegon the Conqueror unified the Seven Kingdoms. Their reign was marked by the practice of incestuous marriages to preserve their bloodline. Overthrown during Robert's Rebellion, the Targaryen legacy was thought to be extinguished. However, Daenerys Targaryen, the last surviving member, seeks to reclaim her family's throne, embodying their house words: "Fire and Blood." From her exile in Essos, Daenerys rises to power, determined to restore the Targaryen dynasty in Westeros.
+
+Current ruler of the House: Daenerys Targaryen
+
+Original owner of Settlement: Meereen, King's Landing
+
+Current owner of Settlement: Meereen
