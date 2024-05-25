@@ -303,3 +303,32 @@ Current ruler of the House: Justin Massey
 Original owner of Settlement: Stonedance
 
 Current owner of Settlement: Stonedance
+
+#Free Folk
+The Free Folk, also known as wildlings, are the people who reside beyond the Wall in the far North of Westeros. They reject the rule of the Seven Kingdoms and consider themselves independent. Living in a harsh environment with scarce resources, the Free Folk have adapted to survive by forming various tribes and clans. They value freedom and individualism, and their society is far less structured than the feudal system of the Seven Kingdoms.
+
+Now United under Mance Rayder, the King-Beyond-the-Wall, the Free folk is marching south towards the Wall. Trying to escape an army that cannot be defeated, according to scouts.
+
+##Rayder
+Mance Rayder, known as the King-Beyond-the-Wall, was once a member of the Night's Watch. During a ranging, he was injured and cared for by a wildling woman who mended his wounds and patched his black cloak with red. Upon returning to the Wall, he was ordered to replace his cloak with a new, wholly black one. This imposition on his freedom made him realize he could never be content in the Watch, leading him to choose a life among the wildlings.
+
+Driven by a vision to unite the Free Folk, Mance set out to find the Horn of Winter, a legendary artifact said to awaken giants from the earth and bring down the Wall. According to some, the Free Folk were also fleeing south to escape an ancient enemy, a threat that compelled them to attempt to cross the Wall. Mance succeeded in uniting all the clans beyond the Wall and led an army of 100,000 southward.
+
+Despite initial successes against the Night's Watch, his forces were ultimately defeated when the Watch received crucial support from Stannis Baratheon.
+
+Current ruler of the House: Mance Rayder
+
+Original owner of Settlement: Frostfang's Camp, Hardhome
+
+Current owner of Settlement: Frostfang's Camp
+
+##Styr Magnar
+Styr was a Thenn warrior and leader of the Thenn tribe. He was known as the Magnar, which is the Thenn title for their leader. Unlike many other wildlings, the Thenns were organized and had a social hierarchy. Styr was a fierce warrior and was feared throughout the Seven Kingdoms for his brutality, and his appetite for human flesh.
+Styr fought in the Battle of Castle Black and was ultimately killed by Jon Snow.
+
+Current ruler of the House: Styr Magnar
+
+Original owner of Settlement: Thenn
+
+Current owner of Settlement: Thenn
+
