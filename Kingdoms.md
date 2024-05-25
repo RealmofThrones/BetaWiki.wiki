@@ -355,3 +355,31 @@ Current ruler of the House: Harma Dogshead
 Original owner of Settlement: Hardhome
 
 Current owner of Settlement: Hardhome
+
+##Sixkins
+Varamyr Sixskins is a wildling skinchanger who is capable of controlling multiple animals at the same time. He is one of the most powerful skinchangers in the North, and was once the mentor to Jon Snow's direwolf Ghost. After failing to take control of Jon Snow's body, Varamyr dies and his spirit is trapped inside his wolf, One-Eye.
+
+Current ruler of the House: Varamyr Sixskins
+
+Original owner of Settlement: Craster's Keep
+
+Current owner of Settlement: Craster's Keep
+
+##Dalba
+Dim Dalba is an elderly warrior and raider and one of the prominent leaders in the Free Folk army gathered by Mance Rayder. Following the defeat of the wildling army in the battle for the Wall, he leads his followers to the relative safety of Hardhome. After being saved by Jon Snow in the Battle of Hardhome, Clan Dalba is taken south of the Wall to settle in the Gift.
+
+Current ruler of the House: Dim Dalba
+
+Original owner of Settlement: Hornfoot
+
+Current owner of Settlement: Hornfoot
+
+##Frozen Shore
+The men of the Frozen Shore are a culture of the Free Folk who inhabit the Frozen Shore, west of the Frostfangs. They fish along the northern coast of the Bay of Ice. They are known to wear sealskin, ride chariots pulled by wolves and on rare occassions; ride ferocious bears into battle.
+
+Current ruler of the House: Great Walrus
+
+Original owner of Settlement: Frozen Shore
+
+Current owner of Settlement: Frozen Shore
+
