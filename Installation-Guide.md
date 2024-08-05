@@ -2,7 +2,11 @@
 
 ## **If a video works better for you check out Carolina Warlords' official installation Video!**
 
-https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
+
+[Carolina Warlords' Channel](https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming)
+
+[Install Video](https://youtu.be/xIeyKVA7CP4?si=5wdKR8NtLWeYMjyd)
+
 
 ## **Before you start installing the mod make sure you have the following things!**
 
@@ -16,7 +20,7 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 5. Get the newest version of [UIExtender](https://www.nexusmods.com/mountandblade2bannerlord/mods/2102?tab=files)!
 
-6. Make sure your game is on the correct game version! If you don't know how to change game versions scroll further down! (Currently 1.2.9)
+6. Make sure your game is on the correct game version! If you don't know how to change game versions scroll further down! (Currently 1.2.10)
 
 7. Make sure you have software to open archive files. We strongly recommend [7zip](https://7-zip.org)!
 
@@ -71,4 +75,4 @@ https://www.youtube.com/watch?v=xIeyKVA7CP4&ab_channel=CarolinaWarlordGaming
 
 ![](https://i.imgur.com/hBosY9h.png)
 
-**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also, check our common issues page [here](https://github.com/WOLOLOMyChild/Realm_of_Thrones_Wiki/wiki/Common-issues)!**
+**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also, check our common issues page [here](https://github.com/RealmofThrones/Wiki/wiki/Common-issues)!**
