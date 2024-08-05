@@ -26,7 +26,9 @@ The Wights do not receive any buff or debuff while playing as them however, they
 
 # Dual Wielding Swords 
 
-Custom Dual wielding compatibility. This requires **_custom crafted_** swords. Equip left-handed sword on top and right-handed underneath (if one sword is on the side and one on the back, you will be dual wielding)
+Custom Dual wielding compatibility. This requires **_custom crafted_** swords. Equip left-handed sword on top and right-handed underneath (if one sword is on the side and one on the back, you will be dual wielding) 
+
+**Note:** You are unable to use both swords while riding a horse. This is intentional. Even in real life, unless you have an extremely trained horse, you wouldn't be able to use both swords at one time on horse back.
 
 # Chariots
 
