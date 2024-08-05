@@ -202,9 +202,7 @@ Manderly Troops - White Harbor Keep
  
 <details>
   <summary>
-
 Cerwyn Troops - Cerwin Keep
-
   </summary>
 
 ![](https://i.imgur.com/9cq5lFD.png)
@@ -220,10 +218,17 @@ Cerwyn Troops - Cerwin Keep
 
   </summary>
 
-* Greyjoy Troops - Pyke Keep
-![](imagelink)
+<details>
+  <summary>
+ Greyjoy Troops - Pyke Keep
+  </summary>
+
+![](https://i.imgur.com/sc06nGh.png)
 
 </details>
+
+</details>
+
 <details>
   <summary>
 
@@ -231,11 +236,21 @@ Cerwyn Troops - Cerwin Keep
 
   </summary>
 
-* Arryn Troops - The Eyrie Keep
-![](imagelink)
+<details>
+  <summary>
+Arryn Troops - The Eyrie Keep
+  </summary>
 
-* Royce Troops - Runestone Keep
-![](imagelink)
+![](https://i.imgur.com/KtyV7v0.png)
+</details>
+
+<details>
+  <summary>
+ Royce Troops - Runestone Keep
+  </summary>
+
+![](https://i.imgur.com/vqQVhye.png)
+</details>
 
 </details>
 
@@ -246,11 +261,21 @@ Cerwyn Troops - Cerwin Keep
 
   </summary>
 
-* Frey Troops - The Twins 
-![](imagelink)
+<details>
+  <summary>
+Frey Troops - The Twins
+  </summary>
 
-* Tully Troops - Riverrun Keep
-![](imagelink)
+![](https://i.imgur.com/QWlIVlf.png)
+</details>
+
+<details>
+  <summary>
+Tully Troops - Riverrun Keep
+  </summary>
+
+![](https://i.imgur.com/xYKbbsR.png)
+</details>
 
 </details>
 
@@ -260,15 +285,30 @@ Cerwyn Troops - Cerwin Keep
 ### The Westerlands
 
   </summary>
+  
+<details>
+  <summary>
+Lannister Troops - Lannisport Keep
+  </summary>
 
-* Lannister Troops - Lannisport Keep
-![](imagelink)
+![](https://i.imgur.com/YCJCD7z.png)
+</details>
 
-* Casterly Rock Troops - Casterly Rock Keep
-![](imagelink)
+<details>
+  <summary>
+Casterly Rock Troops - Casterly Rock Keep
+  </summary>
 
-* Clegane Troops - Clegane's Keep
-![](imagelink)
+![](https://i.imgur.com/ZG4aQvS.png)
+</details>
+
+<details>
+  <summary>
+Clegane Troops - Clegane's Keep
+  </summary>
+
+![]https://i.imgur.com/IeO04KH.png)
+</details>
 
 </details>
 
@@ -279,14 +319,29 @@ Cerwyn Troops - Cerwin Keep
 
   </summary>
 
-* Hightower Troops - Oldtown Keep
-![](imagelink)
+<details>
+  <summary>
+Hightower Troops - Oldtown Keep
+  </summary>
 
-* Tarly Troops - Horn Hill Keep
 ![](imagelink)
+</details>
 
-* Tyrell Troops - Highgarden Keep
+<details>
+  <summary>
+Tarly Troops - Horn Hill Keep
+  </summary>
+
 ![](imagelink)
+</details>
+
+<details>
+  <summary>
+Tyrell Troops - Highgarden Keep
+  </summary>
+
+![](imagelink)
+</details>
 
 </details>
 
