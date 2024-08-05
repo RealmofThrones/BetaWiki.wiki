@@ -157,20 +157,39 @@ Kingsguard - King's Landing Keep (must be owner of king's landing)
 
 </details>
 
+<details>
+  <summary>
 
 ### Iron Islands
 
+  </summary>
+
 * Greyjoy Troops - Pyke Keep
 
+</details>
+<details>
+  <summary>
+
 ### The Vale
+
+</summary>
 
 * Arryn Troops - The Eyrie Keep
 * Royce Troops - Runestone Keep
 
+</details>
+
+<details>
+  <summary>
+
 ### The Riverlands
+
+  </summary>
 
 * Frey Troops - The Twins 
 * Tully Troops - Riverrun Keep
+
+</details>
 
 ### The Westerlands
 
