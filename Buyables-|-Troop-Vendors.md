@@ -1,7 +1,13 @@
 # Buyable Items
 
+<details>
+
+  <summary>
+
 ## Milk of the Poppy
 
+  </summary>
+   
 Milk of the poppy is a healing item in Realm of Thrones. A player can buy it from Maester Pycelle in King's Landing, he can be found inside of the tavern. Once the player talks to him for the first time, every time after that the player can directly talk to him via the city menu. The player can then use it to heal themselves in battle for up to 50 HP. An indication of how many potions the player has left can be seen in the top left corner! 
 
 Use the 'Q' key in order to use 1 milk of the poppy if its equiped.
@@ -13,6 +19,7 @@ Use the 'Q' key in order to use 1 milk of the poppy if its equiped.
 ![](https://i.imgur.com/6leogTb.png)
 
 
+</details>
 
 # Troops
 
