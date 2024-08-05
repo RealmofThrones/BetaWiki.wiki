@@ -26,7 +26,7 @@ The Wights do not receive any buff or debuff while playing as them however, they
 
 # Dual Wielding Swords 
 
-Custom Dual wielding compatibility. This requires **_custom crafted_** swords.
+Custom Dual wielding compatibility. This requires **_custom crafted_** swords. Equip left-handed sword on top and right-handed underneath (if one sword is on the side and one on the back, you will be dual wielding)
 
 # Chariots
 
