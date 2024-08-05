@@ -43,7 +43,7 @@ When you leave from a dock, you enter a boat, and are able to travel anywhere on
 
 ## Battles 
 
-Boat battles spawn when you engage an enemy in the open ocean. If you are close to beach or islands, land battles can still trigger instead of naval battles.
+Boat battles spawn when you engage an enemy in the open ocean. If you are too close to any land, land battles can and will trigger instead of boat battles. Before reporting any bugs or errors for not encountering boat battles, please make sure you are actually in the ocean and away from land.
 
 
 # Enlistment
