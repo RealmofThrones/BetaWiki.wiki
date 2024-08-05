@@ -307,7 +307,7 @@ Casterly Rock Troops - Casterly Rock Keep
 Clegane Troops - Clegane's Keep
   </summary>
 
-![]https://i.imgur.com/IeO04KH.png)
+![](https://i.imgur.com/IeO04KH.png)
 </details>
 
 </details>
@@ -351,15 +351,30 @@ Tyrell Troops - Highgarden Keep
 ### Stormlands
 
   </summary>
+  
+<details>
+  <summary>
+Baratheon Troops - Storm's End Keep
+  </summary>
 
-* Baratheon Troops - Storm's End Keep
 ![](imagelink)
+</details>
 
-* Dondarrion Troops - Blackhaven Keep
-![](imagelink)
+<details>
+  <summary>
+Dondarrion Troops - Blackhaven Keep
+  </summary>
 
-* Tarth Troops - Evenfall Hall
 ![](imagelink)
+</details>
+
+<details>
+  <summary>
+Tarth Troops - Evenfall Hall
+  </summary>
+
+![](imagelink)
+</details>
 
 </details>
 
@@ -370,8 +385,13 @@ Tyrell Troops - Highgarden Keep
 
   </summary>
 
-* Velaryon Troops - Hull Keep
+<details>
+  <summary>
+Velaryon Troops - Hull Keep
+  </summary>
+
 ![](imagelink)
+</details>
 
 </details>
 
@@ -382,11 +402,21 @@ Tyrell Troops - Highgarden Keep
 
   </summary>
 
-* Martell Troops - Dorne Keep
-![](imagelink)
+<details>
+  <summary>
+Martell Troops - Dorne Keep
+  </summary>
 
-* Yronwood Troops - Yronwood Keep
 ![](imagelink)
+</details>
+
+<details>
+  <summary>
+Yronwood Troops - Yronwood Keep
+  </summary>
+
+![](imagelink)
+</details>
 
 </details>
 </details>
