@@ -36,7 +36,6 @@ Introducing Chariots to Bannerlord: Experience epic battles with our new chariot
 
 # Naval Items 
 
-
 ## Ocean Travel
 When you leave from a dock, you enter a boat, and are able to travel anywhere on water. 
 
@@ -45,5 +44,12 @@ When you leave from a dock, you enter a boat, and are able to travel anywhere on
 ## Battles 
 
 Boat battles spawn when you engage an enemy in the open ocean. If you are close to beach or islands, land battles can still trigger instead of naval battles.
+
+
+# Enlistment
+You can serve as a soldier for any lord or mercenary clan. When enlisting with a lord of a kingdom, you will get a mission with criteria to get promoted to a vassal and getting given a castle. To join the army of a king/ruler, you will need at least 40 good relation with said king/ruler.
+
+While you are serving under a lord, king/queen, or ruler you can use equipment from them **or** you can use your own equipment. 
+
 
 # More to be announced
