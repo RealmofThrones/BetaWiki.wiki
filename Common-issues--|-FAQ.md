@@ -97,7 +97,7 @@ ______________________________
 
 ### 14. How do I obtain a flying dragon?
 
-**ANSWER:** The flying dragons are still a work in progress. The only way to get them is by cheating. Open the in-game console (alt + tilde (~) at the same time), type `config.cheat_mode1` and press enter, open your inventory and everything should now be available, and give yourself the flying dragon of your choice.  
+**ANSWER:** The flying dragons are still a work in progress. You can activate them before any battle if you are riding a dragon. Alternatively you can open the in-game console (alt + tilde (~) at the same time), type `config.cheat_mode1` and press enter, open your inventory and everything should now be available, and give yourself the flying dragon of your choice.  
 
 ______________________________
 
