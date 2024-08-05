@@ -37,7 +37,7 @@ There are other dragons available via the cheat menu. Those dragons have the pre
 
 **Side Note: You may receive a dragon via other means if you use mods like _Royal Armoury FIX_!**
 
-
+Additionally, with the 5.5 update, you can now activate flying mode or ground mode before any battle if you are riding a dragon.
 
 ## Dragon Controls
 
