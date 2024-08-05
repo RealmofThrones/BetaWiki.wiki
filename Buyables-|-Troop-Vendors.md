@@ -151,23 +151,23 @@ This feature was introduced in update 5.5 of Realm of Thrones. In order to be ab
 
 * Stark Troops - Winterfell Keep
 
-</sumarry>
+</summary>
 
 ![](https://i.imgur.com/GT52F5W.png)
 
 </details>
  
 * Mormont Troops - Mormont Keep
-![](https://i.imgur.com/GT52F5W.png)
+![](imagelink)
 
 * Umber Troops - Last Hearth Keep 
-![](https://i.imgur.com/GT52F5W.png)
+![](imagelink)
 
 * Karstark Troops - Karhold Keep 
 ![](https://i.imgur.com/GT52F5W.png)
 
 * Bolton Troops - Dreadfort Keep 
-![](https://i.imgur.com/GT52F5W.png)
+![](imagelink)
 
 * Manderly Troops - White Harbor Keep 
 ![](imagelink)
