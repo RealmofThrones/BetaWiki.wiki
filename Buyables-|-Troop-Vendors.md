@@ -45,7 +45,7 @@ If the player has already talked to him he can access his dialogue option via th
 
 ![Mag Mar Tun Doh Weg](https://i.imgur.com/ZKnIEU7.png)
 
-With RoT 5.1 the player now has the option to choose how many giants he wants to buy!
+With RoT 5.1 the player now has the option to choose how many giants they want to buy!
 
 ![](https://i.imgur.com/xF5OTOw.png)
 
@@ -60,7 +60,14 @@ Giants have two possible upgrade paths, melee and range.
 
 </details>
 
+<details>
+
+  <summary>
+
 ## Unsullied 
+
+  </summary>
+
 
 Unsullied are a type of melee unit one can recruit in the city of Astapor. In contrast to most other units the Unsullied don't get recruited from the normal recruitment screen, but they have a dedicated trader, Good Master Thorzak. 
 
@@ -80,6 +87,8 @@ With RoT 5.1 the player now has the option to choose how many Unsullied he wants
 Unsullied are a single rank, single unit troop.
 
 ![](https://i.imgur.com/3lZuRng.png)
+
+</details>
 
 ## Golden Company
 
