@@ -125,7 +125,71 @@ The Golden Company is upgradeable to all three unit types. Melee, range, and cav
 
   </summary>
 
-More information will be inserted here soon.
+This feature was introduced in update 5.5 of Realm of Thrones. In order to be able to purchase there is a requirement of at least 40 positive relation with the lord. Unless you are looking for the Kings Guard, they require ownership of King's Landing.
+
+
+Kingsguard - King's Landing Keep (must be owner of king's landing)
+
+
+<details>
+
+  <summary>
+
+### North:
+
+  </summary>
+
+Stark Troops - Winterfell Keep 
+Mormont Troops - Mormont Keep
+Umber Troops - Last Hearth Keep 
+Karstark Troops - Karhold Keep 
+Bolton Troops - Dreadfort Keep 
+Manderly Troops - White Harbor Keep 
+Cerwyn Troops - Cerwin Keep
+
+</details>
+
+
+### Iron Islands:
+
+Greyjoy Troops - Pyke Keep
+
+### The Vale:
+
+Arryn Troops - The Eyrie Keep
+Royce Troops - Runestone Keep
+
+### Riverlands:
+
+Frey Troops - The Twins 
+Tully Troops - Riverrun Keep
+
+### Westerlands:
+
+Lannister Troops - Lannisport Keep
+Casterly Rock Troops - Casterly Rock Keep
+Clegane Troops - Clegane's Keep
+
+### The Reach:
+
+Hightower Troops - Oldtown Keep
+Tarly Troops - Horn Hill Keep
+Tyrell Troops - Highgarden Keep
+
+### Stormlands:
+
+Baratheon Troops - Storm's End Keep
+Dondarrion Troops - Blackhaven Keep
+Tarth Troops - Evenfall Hall
+
+### Dragonstone:
+
+Velaryon Troops - Hull Keep
+
+### Dorne:
+
+Martell Troops - Dorne Keep
+Yronwood Troops - Yronwood Keep
 
 </details>
 
