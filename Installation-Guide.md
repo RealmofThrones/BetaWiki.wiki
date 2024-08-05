@@ -75,4 +75,4 @@
 
 ![](https://i.imgur.com/hBosY9h.png)
 
-**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also, check our common issues page [here](https://github.com/RealmofThrones/Wiki/wiki/Common-issues)!**
+**Having issues? You are always welcome to join our [https://discord.gg/q4MPDPNk8k](Discord)! Also, check our common issues page [here](https://github.com/RealmofThrones/Wiki/wiki/Common-issues--%7C-FAQ)!**
