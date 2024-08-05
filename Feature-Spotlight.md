@@ -30,6 +30,6 @@ Custom Dual wielding compatibility. This requires **_custom crafted_** swords.
 
 # Chariots
 
-More will be added here in a bit...
+Introducing Chariots to Bannerlord: Experience epic battles with our new chariot mechanics, adding a dynamic and thrilling dimension to your gameplay. Master the art of ancient warfare as you charge into battle, harnessing the power and speed of these formidable vehicles.
 
 # More to be announced
