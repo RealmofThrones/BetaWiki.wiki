@@ -32,7 +32,6 @@ Use the 'Q' key in order to use 1 milk of the poppy if its equiped.
   </summary>
    
 
-
 Giants are a special unit in Realm of Thrones. They can only be recruited via a unique NPC, Mag Mar Tun Doh Weg, that can be found in Thenn! Giants have **10%** damage absorption!
 
 
@@ -48,7 +47,6 @@ If the player has already talked to him he can access his dialogue option via th
 With RoT 5.1 the player now has the option to choose how many giants they want to buy!
 
 ![](https://i.imgur.com/xF5OTOw.png)
-
 
 
 
@@ -90,7 +88,14 @@ Unsullied are a single rank, single unit troop.
 
 </details>
 
+<details>
+
+  <summary>
+
 ## Golden Company
+
+  </summary>
+
 
 The Golden Company are units the player can recruit from Brendel Byrne in the tavern of Volantis.
 
@@ -109,6 +114,8 @@ With RoT 5.1 the player now has the option to choose how many Golden Company rec
 The Golden Company is upgradeable to all three unit types. Melee, range, and cavalry.
 
 ![](https://i.imgur.com/8XGVXRV.png)
+
+</details>
 
 # Pro Tips:
 **1:** If you don't want to look for any of them you can use the command `rot.unlock_town_traders` while in cheat mode to unlock all their options in their respective towns.
