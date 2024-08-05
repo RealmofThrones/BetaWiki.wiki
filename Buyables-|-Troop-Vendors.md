@@ -147,33 +147,69 @@ This feature was introduced in update 5.5 of Realm of Thrones. In order to be ab
   </summary>
 
 <details>
-<summary>
-
-* Stark Troops - Winterfell Keep
-
-</summary>
+  <summary>
+Stark Troops - Winterfell Keep
+  </summary>
 
 ![](https://i.imgur.com/GT52F5W.png)
 
 </details>
  
-* Mormont Troops - Mormont Keep
-![](imagelink)
+<details>
+  <summary>
+Mormont Troops - Mormont Keep
+  </summary>
 
-* Umber Troops - Last Hearth Keep 
-![](imagelink)
+![](https://i.imgur.com/D8yxcJ2.png)
 
-* Karstark Troops - Karhold Keep 
-![](https://i.imgur.com/GT52F5W.png)
+</details>
+ 
+<details>
+  <summary>
+ Umber Troops - Last Hearth Keep 
+  </summary>
 
-* Bolton Troops - Dreadfort Keep 
-![](imagelink)
+![](https://i.imgur.com/oLxwDp6.png)
 
-* Manderly Troops - White Harbor Keep 
-![](imagelink)
+</details>
+ 
+<details>
+  <summary>
+Karstark Troops - Karhold Keep 
+  </summary>
 
-* Cerwyn Troops - Cerwin Keep
-![](imagelink)
+![](https://i.imgur.com/P50B0Cc.png)
+
+</details>
+ 
+<details>
+  <summary>
+Bolton Troops - Dreadfort Keep 
+  </summary>
+
+![](https://i.imgur.com/80w4mkl.png)
+
+</details>
+ 
+<details>
+  <summary>
+Manderly Troops - White Harbor Keep 
+  </summary>
+
+![](https://i.imgur.com/vWTOBAF.png)
+
+</details>
+ 
+<details>
+  <summary>
+
+Cerwyn Troops - Cerwin Keep
+
+  </summary>
+
+![](https://i.imgur.com/9cq5lFD.png)
+
+</details>
 
 </details>
 
