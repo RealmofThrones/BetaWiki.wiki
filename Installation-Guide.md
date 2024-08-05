@@ -29,11 +29,11 @@
 
 ## **Now to the actual installation part!**
 
-### **Step 1:** Right-click the file called "Realm of Thrones 5.1 for Bannerlord 1.2.9.7z". Now select **extract**:
+### **Step 1:** Right-click the file called "Realm of Thrones 5.5.7 for Bannerlord 1.2.10z". Now select **extract**:
 
 ![](https://i.imgur.com/o3REwQy.png)
 
-### **Step 2:** Open the **FOLDER** called ROT 5.1 you got out of the extract from Step 1. You should now see a folder called **Modules**!
+### **Step 2:** Open the **FOLDER** called ROT 5.5 you got out of the extract from Step 1. You should now see a folder called **Modules**!
 
 ![](https://i.imgur.com/9S2wLJw.png)
 
