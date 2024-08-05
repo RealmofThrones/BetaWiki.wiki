@@ -125,27 +125,35 @@ The Golden Company is upgradeable to all three unit types. Melee, range, and cav
 
   </summary>
 
-This feature was introduced in update 5.5 of Realm of Thrones. In order to be able to purchase there is a requirement of at least 40 positive relation with the lord. Unless you are looking for the Kings Guard, they require ownership of King's Landing.
+This feature was introduced in update 5.5 of Realm of Thrones. In order to be able to purchase there is a requirement of at least 40 positive relation with the lord. Unless you are looking for the Kings Guard, they require ownership of King's Landing. 
 
+**Note:** Each Castallation will be found in the *Keep*. They do have a tool tip. If you are unable to see the tool tip. It is safe to assume that they are not there. If this is the case. Please leave the **town** and come back. Do not just leave the keep and try again leave the entire town.
+
+<details>
+  <summary>
+
+### Specials
+
+  </summary>
 
 Kingsguard - King's Landing Keep (must be owner of king's landing)
 
+</details>
 
 <details>
-
   <summary>
 
 ### The North
 
   </summary>
 
-Stark Troops - Winterfell Keep 
-Mormont Troops - Mormont Keep
-Umber Troops - Last Hearth Keep 
-Karstark Troops - Karhold Keep 
-Bolton Troops - Dreadfort Keep 
-Manderly Troops - White Harbor Keep 
-Cerwyn Troops - Cerwin Keep
+* Stark Troops - Winterfell Keep 
+* Mormont Troops - Mormont Keep
+* Umber Troops - Last Hearth Keep 
+* Karstark Troops - Karhold Keep 
+* Bolton Troops - Dreadfort Keep 
+* Manderly Troops - White Harbor Keep 
+* Cerwyn Troops - Cerwin Keep
 
 </details>
 
