@@ -24,4 +24,12 @@ The White Walkers receive an active buff the entire time you are playing as them
 
 The Wights do not receive any buff or debuff while playing as them however, they do make custom sounds.
 
+# Dual Wielding Swords 
+
+Custom Dual wielding compatibility. This requires **_custom crafted_** swords.
+
+# Chariots
+
+More will be added here in a bit...
+
 # More to be announced
