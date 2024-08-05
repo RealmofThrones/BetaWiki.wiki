@@ -324,7 +324,7 @@ Clegane Troops - Clegane's Keep
 Hightower Troops - Oldtown Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/OmUpMb2.png)
 </details>
 
 <details>
@@ -332,7 +332,7 @@ Hightower Troops - Oldtown Keep
 Tarly Troops - Horn Hill Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/zMVXk4z.png)
 </details>
 
 <details>
@@ -340,7 +340,7 @@ Tarly Troops - Horn Hill Keep
 Tyrell Troops - Highgarden Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/mhy2prO.png)
 </details>
 
 </details>
@@ -357,7 +357,7 @@ Tyrell Troops - Highgarden Keep
 Baratheon Troops - Storm's End Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/UohUtlx.png)
 </details>
 
 <details>
@@ -365,7 +365,7 @@ Baratheon Troops - Storm's End Keep
 Dondarrion Troops - Blackhaven Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/EtwQ5QS.png)
 </details>
 
 <details>
@@ -373,7 +373,7 @@ Dondarrion Troops - Blackhaven Keep
 Tarth Troops - Evenfall Hall
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/3GCLxtZ.png)
 </details>
 
 </details>
@@ -390,7 +390,7 @@ Tarth Troops - Evenfall Hall
 Velaryon Troops - Hull Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/D7mopaI.png)
 </details>
 
 </details>
@@ -407,7 +407,7 @@ Velaryon Troops - Hull Keep
 Martell Troops - Dorne Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/DT9P39L.png)
 </details>
 
 <details>
@@ -415,7 +415,7 @@ Martell Troops - Dorne Keep
 Yronwood Troops - Yronwood Keep
   </summary>
 
-![](imagelink)
+![](https://i.imgur.com/dZSlsEH.png)
 </details>
 
 </details>
