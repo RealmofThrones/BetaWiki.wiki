@@ -117,5 +117,18 @@ The Golden Company is upgradeable to all three unit types. Melee, range, and cav
 
 </details>
 
+<details>
+
+  <summary>
+
+## Castellan Troops
+
+  </summary>
+
+More information will be inserted here soon.
+
+</details>
+
+
 # Pro Tips:
 **1:** If you don't want to look for any of them you can use the command `rot.unlock_town_traders` while in cheat mode to unlock all their options in their respective towns.
