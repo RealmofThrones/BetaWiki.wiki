@@ -134,8 +134,13 @@ This feature was introduced in update 5.5 of Realm of Thrones. In order to be ab
 
   </summary>
 
-* Kingsguard - King's Landing Keep (must be owner of king's landing)
+<details>
+  <summary>
+Kingsguard - King's Landing Keep (must be owner of king's landing)
+  </summary>
+
 ![](https://i.imgur.com/4Ow1Lfm.png)
+</details>
 
 </details>
 
