@@ -135,7 +135,7 @@ Kingsguard - King's Landing Keep (must be owner of king's landing)
 
   <summary>
 
-### North:
+### The North
 
   </summary>
 
@@ -150,43 +150,43 @@ Cerwyn Troops - Cerwin Keep
 </details>
 
 
-### Iron Islands:
+### Iron Islands
 
 Greyjoy Troops - Pyke Keep
 
-### The Vale:
+### The Vale
 
 Arryn Troops - The Eyrie Keep
 Royce Troops - Runestone Keep
 
-### Riverlands:
+### The Riverlands
 
 Frey Troops - The Twins 
 Tully Troops - Riverrun Keep
 
-### Westerlands:
+### The Westerlands
 
 Lannister Troops - Lannisport Keep
 Casterly Rock Troops - Casterly Rock Keep
 Clegane Troops - Clegane's Keep
 
-### The Reach:
+### The Reach
 
 Hightower Troops - Oldtown Keep
 Tarly Troops - Horn Hill Keep
 Tyrell Troops - Highgarden Keep
 
-### Stormlands:
+### Stormlands
 
 Baratheon Troops - Storm's End Keep
 Dondarrion Troops - Blackhaven Keep
 Tarth Troops - Evenfall Hall
 
-### Dragonstone:
+### Dragonstone
 
 Velaryon Troops - Hull Keep
 
-### Dorne:
+### Dorne
 
 Martell Troops - Dorne Keep
 Yronwood Troops - Yronwood Keep
