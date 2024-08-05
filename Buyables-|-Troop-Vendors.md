@@ -146,8 +146,16 @@ This feature was introduced in update 5.5 of Realm of Thrones. In order to be ab
 
   </summary>
 
+<details>
+<summary>
+
 * Stark Troops - Winterfell Keep
+
+</sumarry>
+
 ![](https://i.imgur.com/GT52F5W.png)
+
+</details>
  
 * Mormont Troops - Mormont Keep
 ![](https://i.imgur.com/GT52F5W.png)
