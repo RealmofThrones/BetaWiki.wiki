@@ -34,4 +34,16 @@ Custom Dual wielding compatibility. This requires **_custom crafted_** swords. E
 
 Introducing Chariots to Bannerlord: Experience epic battles with our new chariot mechanics, adding a dynamic and thrilling dimension to your gameplay. Master the art of ancient warfare as you charge into battle, harnessing the power and speed of these formidable vehicles.
 
+# Naval Items 
+
+
+## Ocean Travel
+When you leave from a dock, you enter a boat, and are able to travel anywhere on water. 
+
+**Note:** There is no purchasing of boats, you automatically get different boats based on you party size when you leave a dock
+
+## Battles 
+
+Boat battles spawn when you engage an enemy in the open ocean. If you are close to beach or islands, land battles can still trigger instead of naval battles.
+
 # More to be announced
