@@ -27,7 +27,7 @@ This event happens by **Day 180** and is non-interactable.
 
 ## Red Wedding 
 
-This event happens by **Day 234** and is interactable.
+This event happens by **Day 220** and is interactable. Additionally, a mission will pop-up, you can then go to the twins and check the town menu for a battle to help Robb Stark Escape.
 
 <details> 
   <summary>Click here for the interaction option.</summary>
