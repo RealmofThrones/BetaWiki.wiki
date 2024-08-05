@@ -23,8 +23,15 @@ Use the 'Q' key in order to use 1 milk of the poppy if its equiped.
 
 # Troops
 
+<details>
+
+  <summary>
 
 ## Giants
+
+  </summary>
+   
+
 
 Giants are a special unit in Realm of Thrones. They can only be recruited via a unique NPC, Mag Mar Tun Doh Weg, that can be found in Thenn! Giants have **10%** damage absorption!
 
@@ -51,7 +58,7 @@ Giants have two possible upgrade paths, melee and range.
 
 ![](https://i.imgur.com/wT2fEfK.png)
 
-
+</details>
 
 ## Unsullied 
 
