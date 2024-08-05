@@ -172,7 +172,7 @@ Kingsguard - King's Landing Keep (must be owner of king's landing)
 
 ### The Vale
 
-</summary>
+  </summary>
 
 * Arryn Troops - The Eyrie Keep
 * Royce Troops - Runestone Keep
@@ -191,33 +191,67 @@ Kingsguard - King's Landing Keep (must be owner of king's landing)
 
 </details>
 
+<details>
+  <summary>
+
 ### The Westerlands
+
+  </summary>
 
 * Lannister Troops - Lannisport Keep
 * Casterly Rock Troops - Casterly Rock Keep
 * Clegane Troops - Clegane's Keep
 
+</details>
+
+<details>
+  <summary>
+
 ### The Reach
+
+  </summary>
 
 * Hightower Troops - Oldtown Keep
 * Tarly Troops - Horn Hill Keep
 * Tyrell Troops - Highgarden Keep
 
+</details>
+
+<details>
+  <summary>
+
 ### Stormlands
+
+  </summary>
 
 * Baratheon Troops - Storm's End Keep
 * Dondarrion Troops - Blackhaven Keep
 * Tarth Troops - Evenfall Hall
 
+</details>
+
+<details>
+  <summary>
+
 ### Dragonstone
+
+  </summary>
 
 * Velaryon Troops - Hull Keep
 
+</details>
+
+<details>
+  <summary>
+
 ### Dorne
+
+  </summary>
 
 * Martell Troops - Dorne Keep
 * Yronwood Troops - Yronwood Keep
 
+</details>
 </details>
 
 
