@@ -1,4 +1,4 @@
-Realm of Thrones has some unique features and gameplay elements. For some of those the player can adjust settings via the mod [https://www.nexusmods.com/mountandblade2bannerlord/mods/612](Mod Configuration Menu). The following part will touch upon every setting RoT provides.
+Realm of Thrones has some unique features and gameplay elements. For some of those the player can adjust settings via the mod (Mod Configuration Menu)[https://www.nexusmods.com/mountandblade2bannerlord/mods/612]. The following part will touch upon every setting RoT provides.
 
 
 ## Max Wight Spawns
