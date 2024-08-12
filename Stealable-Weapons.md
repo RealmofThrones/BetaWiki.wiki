@@ -22,11 +22,11 @@ stealable from _Barristan Selmy_
 
 ### Red Rain
 
-stealable from _Hilmar Drumm_
+stealable from _Dunstan Drumm_
 
 ### Lady Forlorn
 
-stealable from _Lynn Corbray_
+stealable from _Lyn Corbray_
 
 ### Vigilance
 
@@ -48,9 +48,9 @@ stealable from _Aegon Targaryen_
 
 stealable from _Oberyn Martell_
 
-### Celtigar Valyrian Steel Axe 
+### Crab's Pincer 
 
-stealable from _Arthor Celtigar_
+stealable from _Ardrian Celtigar_
 
 ### Darksister
 
@@ -82,7 +82,7 @@ stealable from _Brienne of Tarth_
 
 ### Robert Baratheon's Hammer
 
-stealable from _Robert Baratheon_
+stealable from _Gendry the Companion_
 
 ### Ice
 
