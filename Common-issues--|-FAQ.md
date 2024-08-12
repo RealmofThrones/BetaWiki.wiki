@@ -103,7 +103,7 @@ ______________________________
 ### 9. Where do I go if I have questions about other mods alongside RoT?
   </summary>
 
-**ANSWER:** The team is here to assist with RoT issues first and foremost. If you have issues with other mods, you can visit their Discord server for help or post your question in #other-bugs-and-crashes keeping in mind that the team may not always have an answer. 
+**ANSWER:** The team is here to assist with RoT issues first and foremost. If you have issues with other mods, you can visit their Discord server for help or post your question in #modlist-bugs-and-crashes keeping in mind that the team may not always have an answer. 
 </details>
 
 ______________________________
