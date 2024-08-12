@@ -136,7 +136,7 @@ This feature was introduced in update 5.5 of Realm of Thrones. In order to be ab
 
 <details>
   <summary>
-Kingsguard - King's Landing Keep (must be owner of king's landing)
+Kingsguard - King's Landing Keep (Must have your own kingdom and be the owner of Kings Landing)
   </summary>
 
 ![](https://i.imgur.com/4Ow1Lfm.png)
