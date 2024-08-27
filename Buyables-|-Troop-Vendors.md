@@ -409,7 +409,7 @@ Velaryon Troops - Hull Keep
 
 <details>
   <summary>
-Martell Troops - Dorne Keep
+Martell Troops - Sunspear Keep
   </summary>
 
 ![](https://i.imgur.com/DT9P39L.png)
