@@ -37,7 +37,7 @@ Giants are a special unit in Realm of Thrones. They can only be recruited via a 
 
 ### Recruiting
 
-To recruit a giant the player has to go to Thenn and go to the tavern. Once he encounters **Mag Mar Tun Doh Weg** the player can talk to him and recruit **one giant** at a time for **10,000 gold/15k** each. 
+To recruit a giant the player has to go to Thenn and go to the tavern. Once he encounters **Mag Mar Tun Doh Weg** the player can talk to him and recruit **one giant** at a time for **10,000 gold/10k** each. 
 
 If the player has already talked to him they can access him in the menu.
 
