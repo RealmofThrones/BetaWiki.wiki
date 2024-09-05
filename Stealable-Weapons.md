@@ -74,7 +74,7 @@ stealable from _Harras Harlaw_
 
 ### Sword of the Mountain
 
-stealable from _Gregor Clegain_
+stealable from _Gregor Clegane_
 
 ### Oathkeeper
 
