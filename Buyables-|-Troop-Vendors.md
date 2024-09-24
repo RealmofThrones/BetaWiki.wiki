@@ -125,7 +125,7 @@ The Golden Company is upgradeable to all three unit types. Melee, range, and cav
 
   </summary>
 
-This feature was introduced in update 5.5 of Realm of Thrones. In order to be able to purchase there is a requirement of at least 40 positive relation with the lord. Unless you are looking for the Kings Guard, they require ownership of King's Landing. 
+This feature was introduced in update 5.5 of Realm of Thrones. In order to be able to purchase there is a requirement of at least 40 positive relation with the lord. Unless you are looking for the Kings Guard, they require ownership of King's Landing. In order to purchase any of the following troops you need to visit the Castellan seller inside of the keep. 
 
 <details>
   <summary>
