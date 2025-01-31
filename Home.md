@@ -1,11 +1,13 @@
-# Welcome to the wiki of the Mount & Blade II Bannerlord mod **Realm of Thrones**!
+# Welcome to the Realm of Thrones 6.0 Wiki
 
+### Realm of Thrones 6.0 is currently available to playtest for our [Patreon](https://patreon.com/user?u=22327201&utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_fan&utm_content=join_link) members.
+### Members are given exclusive roles on our [discord](https://discord.gg/q4MPDPNk8k). You then use that role to authorize on our [website](https://realm-of-thrones.com/), where you access the download.
 
-## Version 5.5 just released and is currently available to EVERYONE! Join our [Discord](https://discord.gg/q4MPDPNk8k) for more information and be part of the community!
+***
 
-In this wiki, you will find information on some of the in-game items and features of Realm of Thrones. This wiki will be a continuous work in progress. We will add to it as we see fit. 
+In this wiki, you will find information on the items and features in Realm of Thrones. This wiki is a constant work in progress - and will be updated over time as we see fit.
 
-We recommend using this extension to make your life easier and GitHub Wikis searchable:
+To navigate the Wiki, we recommend using this extension. It gives you the option of searching for keywords - instead of navigating through the headers.
 
 [GitHub Wiki Search for Chrome](https://chromewebstore.google.com/detail/github-wiki-search/neadealkfeligebmmolcibhbcdfplhhg)
 
